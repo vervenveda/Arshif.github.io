@@ -1,14 +1,8 @@
 {
-  "version": 5,
+  "version": 6,
   "sourceId": "verve.arshif",
   "name": "ARSHIF — The Living Archive of Human Knowledge",
-  "classification": [
-    "research",
-    "information",
-    "humanities",
-    "curriculum",
-    "public-learning"
-  ],
+  "classification": "research-information",
   "homepage": "https://vervenveda.com/Arshif.github.io/",
   "hallsDirectory": "https://vervenveda.com/Arshif.github.io/halls/",
   "audiences": [
@@ -547,7 +541,7 @@
     "repairOrDuplicate": "Do not route learners to records marked repair, unavailable, missing-current-tree, or duplicate.",
     "externalResearch": "Use reviewed gateways as independent sources; inclusion is not blanket endorsement."
   },
-  "updated": "2026-08-15",
+  "updated": "2026-11-29",
   "specialistModel": {
     "resourceOwner": {
       "id": "arshif",
@@ -606,5 +600,348 @@
       ],
       "boundary": "Eiren is the literary steward and teaching specialist within ARSHIF's literary domain. ARSHIF retains provenance, preservation, source-status, archival ethics and collection authority. Khaemenes retains formal academic progression, assessment and mastery authority."
     }
+  },
+  "classificationTags": [
+    "research",
+    "information",
+    "humanities",
+    "curriculum",
+    "public-learning"
+  ],
+  "mentorSearchable": true,
+  "inventoryAuthority": "canonical-hall-reference-only",
+  "resources": [
+    {
+      "id": "reading-literacy",
+      "title": "Reading & Literacy Hall",
+      "url": "https://vervenveda.com/Arshif.github.io/halls/literacy-childrens-classics/",
+      "description": "ARSHIF canonical hall — public research doorway; source-specific rights and provenance remain applicable.",
+      "classification": "research-information",
+      "audiences": [
+        "higher-learning",
+        "adult",
+        "parent"
+      ],
+      "roles": [
+        "parent",
+        "educator"
+      ],
+      "domains": [
+        "reading",
+        "literacy",
+        "children",
+        "classics",
+        "phonics",
+        "middle school"
+      ],
+      "skills": [
+        "research",
+        "source-evaluation"
+      ],
+      "tags": [
+        "reading",
+        "literacy",
+        "children",
+        "classics",
+        "phonics",
+        "middle school",
+        "archive-reference"
+      ],
+      "mentorEligible": true,
+      "resourceType": "archive-hall",
+      "inventoryAuthority": "canonical-hall-reference-only",
+      "externalInformation": true,
+      "requiresExplicitQuery": true,
+      "policyTags": [
+        "reference-only",
+        "no-training-approval",
+        "source-rights-review"
+      ]
+    },
+    {
+      "id": "world-classics",
+      "title": "World Classics & Humanities Hall",
+      "url": "https://vervenveda.com/Arshif.github.io/halls/literacy-world-classics/",
+      "description": "ARSHIF canonical hall — public research doorway; source-specific rights and provenance remain applicable.",
+      "classification": "research-information",
+      "audiences": [
+        "higher-learning",
+        "adult",
+        "parent"
+      ],
+      "roles": [
+        "parent",
+        "educator"
+      ],
+      "domains": [
+        "classics",
+        "world literature",
+        "humanities",
+        "university",
+        "research"
+      ],
+      "skills": [
+        "research",
+        "source-evaluation"
+      ],
+      "tags": [
+        "classics",
+        "world literature",
+        "humanities",
+        "university",
+        "research",
+        "archive-reference"
+      ],
+      "mentorEligible": true,
+      "resourceType": "archive-hall",
+      "inventoryAuthority": "canonical-hall-reference-only",
+      "externalInformation": true,
+      "requiresExplicitQuery": true,
+      "policyTags": [
+        "reference-only",
+        "no-training-approval",
+        "source-rights-review"
+      ]
+    },
+    {
+      "id": "poetry",
+      "title": "Poetry Hall",
+      "url": "https://vervenveda.com/Arshif.github.io/halls/literacy-poetry-9th-university/",
+      "description": "ARSHIF canonical hall — public research doorway; source-specific rights and provenance remain applicable.",
+      "classification": "research-information",
+      "audiences": [
+        "higher-learning",
+        "adult",
+        "parent"
+      ],
+      "roles": [
+        "parent",
+        "educator"
+      ],
+      "domains": [
+        "poetry",
+        "writing",
+        "craft",
+        "workshop",
+        "literature"
+      ],
+      "skills": [
+        "research",
+        "source-evaluation"
+      ],
+      "tags": [
+        "poetry",
+        "writing",
+        "craft",
+        "workshop",
+        "literature",
+        "archive-reference"
+      ],
+      "mentorEligible": true,
+      "resourceType": "archive-hall",
+      "inventoryAuthority": "canonical-hall-reference-only",
+      "externalInformation": true,
+      "requiresExplicitQuery": true,
+      "policyTags": [
+        "reference-only",
+        "no-training-approval",
+        "source-rights-review"
+      ]
+    },
+    {
+      "id": "lost-works",
+      "title": "The Palimpsest Vault",
+      "url": "https://vervenveda.com/Arshif.github.io/halls/literacy-lost-books/",
+      "description": "ARSHIF canonical hall — public research doorway; source-specific rights and provenance remain applicable.",
+      "classification": "research-information",
+      "audiences": [
+        "higher-learning",
+        "adult",
+        "parent"
+      ],
+      "roles": [
+        "parent",
+        "educator"
+      ],
+      "domains": [
+        "lost works",
+        "archives",
+        "manuscripts",
+        "censorship",
+        "preservation"
+      ],
+      "skills": [
+        "research",
+        "source-evaluation"
+      ],
+      "tags": [
+        "lost works",
+        "archives",
+        "manuscripts",
+        "censorship",
+        "preservation",
+        "archive-reference"
+      ],
+      "mentorEligible": true,
+      "resourceType": "archive-hall",
+      "inventoryAuthority": "canonical-hall-reference-only",
+      "externalInformation": true,
+      "requiresExplicitQuery": true,
+      "policyTags": [
+        "reference-only",
+        "no-training-approval",
+        "source-rights-review"
+      ]
+    },
+    {
+      "id": "philosophy",
+      "title": "Philosophy Hall",
+      "url": "https://vervenveda.com/Arshif.github.io/halls/philosophy/",
+      "description": "ARSHIF canonical hall — public research doorway; source-specific rights and provenance remain applicable.",
+      "classification": "research-information",
+      "audiences": [
+        "higher-learning",
+        "adult",
+        "parent"
+      ],
+      "roles": [
+        "parent",
+        "educator"
+      ],
+      "domains": [
+        "philosophy",
+        "logic",
+        "ethics",
+        "ideas",
+        "research"
+      ],
+      "skills": [
+        "research",
+        "source-evaluation"
+      ],
+      "tags": [
+        "philosophy",
+        "logic",
+        "ethics",
+        "ideas",
+        "research",
+        "archive-reference"
+      ],
+      "mentorEligible": true,
+      "resourceType": "archive-hall",
+      "inventoryAuthority": "canonical-hall-reference-only",
+      "externalInformation": true,
+      "requiresExplicitQuery": true,
+      "policyTags": [
+        "reference-only",
+        "no-training-approval",
+        "source-rights-review"
+      ]
+    },
+    {
+      "id": "travel-exploration",
+      "title": "Travelogues & Exploration Hall",
+      "url": "https://vervenveda.com/Arshif.github.io/halls/exploration-travelogues/",
+      "description": "ARSHIF canonical hall — public research doorway; source-specific rights and provenance remain applicable.",
+      "classification": "research-information",
+      "audiences": [
+        "higher-learning",
+        "adult",
+        "parent"
+      ],
+      "roles": [
+        "parent",
+        "educator"
+      ],
+      "domains": [
+        "travel",
+        "maps",
+        "geography",
+        "exploration",
+        "fieldwork",
+        "gis"
+      ],
+      "skills": [
+        "research",
+        "source-evaluation"
+      ],
+      "tags": [
+        "travel",
+        "maps",
+        "geography",
+        "exploration",
+        "fieldwork",
+        "gis",
+        "archive-reference"
+      ],
+      "mentorEligible": true,
+      "resourceType": "archive-hall",
+      "inventoryAuthority": "canonical-hall-reference-only",
+      "externalInformation": true,
+      "requiresExplicitQuery": true,
+      "policyTags": [
+        "reference-only",
+        "no-training-approval",
+        "source-rights-review"
+      ]
+    },
+    {
+      "id": "theatre",
+      "title": "Theatre Hall",
+      "url": "https://vervenveda.com/Arshif.github.io/halls/theatre/",
+      "description": "ARSHIF canonical hall — public research doorway; source-specific rights and provenance remain applicable.",
+      "classification": "research-information",
+      "audiences": [
+        "higher-learning",
+        "adult",
+        "parent"
+      ],
+      "roles": [
+        "parent",
+        "educator"
+      ],
+      "domains": [
+        "theatre",
+        "acting",
+        "directing",
+        "playwriting",
+        "performance",
+        "design"
+      ],
+      "skills": [
+        "research",
+        "source-evaluation"
+      ],
+      "tags": [
+        "theatre",
+        "acting",
+        "directing",
+        "playwriting",
+        "performance",
+        "design",
+        "archive-reference"
+      ],
+      "mentorEligible": true,
+      "resourceType": "archive-hall",
+      "inventoryAuthority": "canonical-hall-reference-only",
+      "externalInformation": true,
+      "requiresExplicitQuery": true,
+      "policyTags": [
+        "reference-only",
+        "no-training-approval",
+        "source-rights-review"
+      ]
+    }
+  ],
+  "mentorProjectionPolicy": {
+    "scope": "adult and parent/educator explicit-query reference discovery only",
+    "withheldCanonicalHallIds": [
+      "oral-traditions",
+      "bible-history"
+    ],
+    "withheldReason": "Community permissions and faith-specific policy require dedicated review before central recommendation.",
+    "trainingApproved": false,
+    "automaticTranscriptCredit": false,
+    "sourceAuthority": "arshif"
   }
 }
