@@ -75,7 +75,7 @@ window.addEventListener('load',async()=>{
   overlay.querySelector('.vnv-menu-close').click();
   checks.close=overlay.dataset.open==='false';
   document.querySelector('[data-ac-feature]').click();checks.feature=id('acFeatureDialog').open;id('acFeatureDialog').querySelector('[data-ac-close]').click();
-  metrics={tickerGap:ar.top-tr.bottom,headerGap:hr.top-ar.bottom,translator:{top:lr.top,bottom:lr.bottom},header:{top:hr.top,bottom:hr.bottom},colors,bodyWidth:document.documentElement.scrollWidth};
+  metrics={cardReading:{bg:cardStyle.backgroundColor,color:desc.color,fontSize:desc.fontSize,textAlign:desc.textAlign},tickerGap:ar.top-tr.bottom,headerGap:hr.top-ar.bottom,translator:{top:lr.top,bottom:lr.bottom},header:{top:hr.top,bottom:hr.bottom},colors,bodyWidth:document.documentElement.scrollWidth};
  }catch(e){checks.exception=false;metrics.error=String(e)}
  const xhr=new XMLHttpRequest();xhr.open('POST','/receipt');xhr.setRequestHeader('Content-Type','application/json');xhr.send(JSON.stringify({width:innerWidth,checks,metrics,pass:Object.values(checks).every(Boolean)}));
 });

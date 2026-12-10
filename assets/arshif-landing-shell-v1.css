@@ -159,3 +159,14 @@ body[data-arshif-landing-shell="v1"] > .site-footer .footer-links a{background:t
  body[data-arshif-landing-shell="v1"] main#main-content :is(#hallGrid,#matrixGrid,#researchGrid,#networkGrid,#futureGrid,.ad-grid) > :is(.hall-card,.future-card,article),
  body[data-arshif-landing-shell="v1"] main#main-content :is(#hallGrid,#matrixGrid,#researchGrid,#networkGrid,#futureGrid,.ad-grid) > :is(.hall-card,.future-card,article):nth-last-child(1 of :not([hidden])):nth-child(odd of :not([hidden])){grid-column:auto!important}
 }
+
+/* Match the existing catalogue-specific selectors, not just generic card classes. */
+body[data-arshif-landing-shell="v1"] main#main-content :is(#hallGrid,#matrixGrid,#researchGrid,#networkGrid) > .hall-card,
+body[data-arshif-landing-shell="v1"] main#main-content #futureGrid > .future-card{
+ background:var(--arshif-shell-cream)!important;color:var(--arshif-shell-charcoal)!important;
+}
+body[data-arshif-landing-shell="v1"] main#main-content :is(#hallGrid,#matrixGrid,#researchGrid,#networkGrid) > .hall-card :is(.hall-description,.hall-status-note),
+body[data-arshif-landing-shell="v1"] main#main-content #futureGrid > .future-card p{
+ color:var(--arshif-shell-charcoal)!important;-webkit-text-fill-color:var(--arshif-shell-charcoal)!important;
+ font:400 18px/1.7 "Brandon Grotesque",Nunito,Arial,sans-serif!important;text-align:left!important;opacity:1!important;
+}
