@@ -76,3 +76,39 @@ body[data-arshif-advanced-shell] :is(.chamber,.aph-view){scroll-margin-top:calc(
  body[data-arshif-advanced-shell="world"] .work-grid>article:last-child:nth-child(odd){grid-column:span 2}
  body[data-arshif-advanced-shell="world"] .work-grid>article:nth-last-child(1 of :not([style*="display: none"])):nth-child(odd of :not([style*="display: none"])){grid-column:2/span 2}
 }
+
+/* AR-SHELL01E — Philosophy and Theatre, opt-in local scholarly themes. */
+body:is([data-arshif-advanced-shell="philosophy"],[data-arshif-advanced-shell="theatre"])>.hero{padding:33px 0;border-radius:7px}
+body:is([data-arshif-advanced-shell="philosophy"],[data-arshif-advanced-shell="theatre"])>.hero .eyebrow{font:400 33px/1.15 var(--hall-title);letter-spacing:normal;text-transform:none}
+body:is([data-arshif-advanced-shell="philosophy"],[data-arshif-advanced-shell="theatre"])>.hero h1{font:400 66px/1.1 var(--hall-title);letter-spacing:normal;overflow-wrap:anywhere}
+body:is([data-arshif-advanced-shell="philosophy"],[data-arshif-advanced-shell="theatre"])>.hero .lead{font:400 18px/1.7 var(--hall-reading);max-width:70ch;text-align:left;color:var(--hall-cream)}
+body:is([data-arshif-advanced-shell="philosophy"],[data-arshif-advanced-shell="theatre"])>.hero .hero-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-width:800px;margin-inline:auto;grid-auto-rows:1fr}
+body:is([data-arshif-advanced-shell="philosophy"],[data-arshif-advanced-shell="theatre"])>.hero .hero-actions .btn{background:var(--hall-cream);color:var(--hall-charcoal);border:1px solid var(--hall-cream);border-radius:7px;min-height:48px;font:400 16px/1.4 var(--hall-reading);letter-spacing:normal;text-transform:none;text-align:center}
+body:is([data-arshif-advanced-shell="philosophy"],[data-arshif-advanced-shell="theatre"])>.tabs{position:relative;top:auto;display:flex;flex-wrap:wrap;justify-content:center;gap:7px}
+body:is([data-arshif-advanced-shell="philosophy"],[data-arshif-advanced-shell="theatre"])>.tabs .tab{flex:0 1 210px;min-height:48px;border-radius:7px;font:400 16px/1.4 var(--hall-reading);white-space:normal;text-align:center}
+body:is([data-arshif-advanced-shell="philosophy"],[data-arshif-advanced-shell="theatre"]) :is(main#main,.dossier) :is(p,li){font-size:18px!important;line-height:1.7!important;font-weight:400!important;text-align:left!important;overflow-wrap:anywhere}
+body:is([data-arshif-advanced-shell="philosophy"],[data-arshif-advanced-shell="theatre"]) :is(main#main,.dossier) :is(h2,h3){font-family:var(--hall-title);font-weight:400;text-align:center;overflow-wrap:anywhere}
+body:is([data-arshif-advanced-shell="philosophy"],[data-arshif-advanced-shell="theatre"]) :is(.stat span,.notice,.code,.course-foot,.mini span,.meta,.ribbon,.questions,.practice,.module label,.summary,.output,.choice,.term span,.links a,.source a,.resource a){font-size:16px;line-height:1.5;font-weight:400;overflow-wrap:anywhere}
+body:is([data-arshif-advanced-shell="philosophy"],[data-arshif-advanced-shell="theatre"]) .code{color:#E3CCA0}
+body:is([data-arshif-advanced-shell="philosophy"],[data-arshif-advanced-shell="theatre"]) :is(main#main,.dossier) :is(button,select,input:not([type=checkbox]):not([type=radio]),textarea,.btn){font:400 16px/1.4 var(--hall-reading);border-radius:7px;max-width:100%;min-width:0;letter-spacing:normal;text-transform:none}
+body:is([data-arshif-advanced-shell="philosophy"],[data-arshif-advanced-shell="theatre"]) :is(main#main,.dossier) :is(button,.btn){min-height:44px;white-space:normal;overflow-wrap:anywhere}
+body:is([data-arshif-advanced-shell="philosophy"],[data-arshif-advanced-shell="theatre"]) :is(.stats,.course,.thinker,.play,.module,.school,.skill,.tool,.source,.resource,.detail,.mini,.search-panel,.summary,.notice,.prose,.quiz-card,.quiz-q,.row,.term,.portfolio article,.dossier){border-radius:7px}
+body:is([data-arshif-advanced-shell="philosophy"],[data-arshif-advanced-shell="theatre"]) :is(.course-grid,.thinker-grid,.play-grid,.module-grid,.school-grid,.skill-grid,.tool-grid,.source-grid,.resource-grid){grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:1fr;align-items:stretch}
+body:is([data-arshif-advanced-shell="philosophy"],[data-arshif-advanced-shell="theatre"]) :is(.course-grid,.thinker-grid,.play-grid,.module-grid,.school-grid,.skill-grid,.tool-grid,.source-grid,.resource-grid)>article{grid-column:span 2;min-width:0}
+body:is([data-arshif-advanced-shell="philosophy"],[data-arshif-advanced-shell="theatre"]) :is(.course-grid,.thinker-grid,.play-grid,.module-grid,.school-grid,.skill-grid,.tool-grid,.source-grid,.resource-grid)>article:last-child:nth-child(odd){grid-column:2/span 2}
+body:is([data-arshif-advanced-shell="philosophy"],[data-arshif-advanced-shell="theatre"]) :is(.course-actions,.card-actions)>:is(button,a){flex:1 1 0;min-width:0;text-align:center;justify-content:center;align-content:center}
+body:is([data-arshif-advanced-shell="philosophy"],[data-arshif-advanced-shell="theatre"]) .course-actions .primary{background:var(--hall-cream);color:var(--hall-charcoal)}
+body:is([data-arshif-advanced-shell="philosophy"],[data-arshif-advanced-shell="theatre"]) .overlay.show{z-index:2147482999!important}
+body:is([data-arshif-advanced-shell="philosophy"],[data-arshif-advanced-shell="theatre"]) .dossier{min-width:0}
+body:is([data-arshif-advanced-shell="philosophy"],[data-arshif-advanced-shell="theatre"]) .dossier>div[data-arshif-former-header]{position:sticky;top:0;display:flex;align-items:center;justify-content:space-between;gap:11px;padding:17px;background:#101520;border-bottom:1px solid var(--line);z-index:1}
+body:is([data-arshif-advanced-shell="philosophy"],[data-arshif-advanced-shell="theatre"]) .dossier>div[data-arshif-former-header]>div{min-width:0;flex:1}
+body:is([data-arshif-advanced-shell="philosophy"],[data-arshif-advanced-shell="theatre"]) .view{scroll-margin-top:calc(var(--vnv-header-top,66px) + 50px)}
+@media(max-width:620px){
+body:is([data-arshif-advanced-shell="philosophy"],[data-arshif-advanced-shell="theatre"])>.hero h1{font-size:clamp(32px,9vw,66px)}
+body:is([data-arshif-advanced-shell="philosophy"],[data-arshif-advanced-shell="theatre"])>.hero .eyebrow{font-size:clamp(24px,7vw,33px)}
+body:is([data-arshif-advanced-shell="philosophy"],[data-arshif-advanced-shell="theatre"])>.hero .hero-actions{grid-template-columns:1fr;max-width:320px}
+body:is([data-arshif-advanced-shell="philosophy"],[data-arshif-advanced-shell="theatre"]) :is(.course-grid,.thinker-grid,.play-grid,.module-grid,.school-grid,.skill-grid,.tool-grid,.source-grid,.resource-grid){grid-template-columns:minmax(0,1fr);grid-auto-rows:auto}
+body:is([data-arshif-advanced-shell="philosophy"],[data-arshif-advanced-shell="theatre"]) :is(.course-grid,.thinker-grid,.play-grid,.module-grid,.school-grid,.skill-grid,.tool-grid,.source-grid,.resource-grid)>article{grid-column:auto}
+body:is([data-arshif-advanced-shell="philosophy"],[data-arshif-advanced-shell="theatre"]) :is(.course-grid,.thinker-grid,.play-grid,.module-grid,.school-grid,.skill-grid,.tool-grid,.source-grid,.resource-grid)>article:last-child:nth-child(odd){grid-column:auto}
+body:is([data-arshif-advanced-shell="philosophy"],[data-arshif-advanced-shell="theatre"])>.tabs .tab{flex-basis:calc(50% - 7px)}
+}
