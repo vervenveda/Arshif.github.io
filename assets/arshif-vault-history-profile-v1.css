@@ -1,0 +1,51 @@
+/* AR-SHELL01G — Vault and Bible & History, opt-in local scholarly themes. */
+body:is([data-arshif-advanced-shell="vault"],[data-arshif-advanced-shell="bible-history"])>.hero{padding:33px 0;border-radius:7px}
+body:is([data-arshif-advanced-shell="vault"],[data-arshif-advanced-shell="bible-history"])>.hero .eyebrow{font:400 33px/1.15 var(--hall-title);letter-spacing:normal;text-transform:none}
+body:is([data-arshif-advanced-shell="vault"],[data-arshif-advanced-shell="bible-history"])>.hero h1{font:400 66px/1.1 var(--hall-title);letter-spacing:normal;overflow-wrap:anywhere}
+body:is([data-arshif-advanced-shell="vault"],[data-arshif-advanced-shell="bible-history"])>.hero .lead{font:400 18px/1.7 var(--hall-reading);max-width:70ch;text-align:left;color:var(--hall-cream)}
+body:is([data-arshif-advanced-shell="vault"],[data-arshif-advanced-shell="bible-history"])>.hero :is(.hero-actions,.actions){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-width:800px;margin-inline:auto;grid-auto-rows:1fr}
+body:is([data-arshif-advanced-shell="vault"],[data-arshif-advanced-shell="bible-history"])>.hero :is(.hero-actions,.actions) .btn{background:var(--hall-cream);color:var(--hall-charcoal);border:1px solid var(--hall-cream);border-radius:7px;min-height:48px;font:400 16px/1.4 var(--hall-reading);letter-spacing:normal;text-transform:none;text-align:center}
+body:is([data-arshif-advanced-shell="vault"],[data-arshif-advanced-shell="bible-history"])>.tabs{position:relative;top:auto;display:flex;flex-wrap:wrap;justify-content:center;gap:7px}
+body:is([data-arshif-advanced-shell="vault"],[data-arshif-advanced-shell="bible-history"])>.tabs .tab{flex:0 1 210px;min-height:48px;border-radius:7px;font:400 16px/1.4 var(--hall-reading);white-space:normal;text-align:center}
+body:is([data-arshif-advanced-shell="vault"],[data-arshif-advanced-shell="bible-history"]) :is(main#main,.dossier) :is(p,li){font-size:18px!important;line-height:1.7!important;font-weight:400!important;text-align:left!important;overflow-wrap:anywhere}
+body:is([data-arshif-advanced-shell="vault"],[data-arshif-advanced-shell="bible-history"]) :is(main#main,.dossier) :is(h2,h3){font-family:var(--hall-title);font-weight:400;text-align:center;overflow-wrap:anywhere}
+body:is([data-arshif-advanced-shell="vault"],[data-arshif-advanced-shell="bible-history"]) :is(.stat span,.notice,.course-code,.badge,.protocol-pill span,.code,.course-foot,.mini span,.meta,.ribbon,.questions,.practice,.module label,.summary,.output,.choice,.term span,.links a,.source a,.resource a){font-size:16px;line-height:1.5;font-weight:400;overflow-wrap:anywhere}
+body:is([data-arshif-advanced-shell="vault"],[data-arshif-advanced-shell="bible-history"]) .code{color:#E3CCA0}
+body:is([data-arshif-advanced-shell="vault"],[data-arshif-advanced-shell="bible-history"]) :is(main#main,.dossier) :is(button,select,input:not([type=checkbox]):not([type=radio]),textarea,.btn){font:400 16px/1.4 var(--hall-reading);border-radius:7px;max-width:100%;min-width:0;letter-spacing:normal;text-transform:none}
+body:is([data-arshif-advanced-shell="vault"],[data-arshif-advanced-shell="bible-history"]) :is(main#main,.dossier) :is(button,.btn){min-height:44px;white-space:normal;overflow-wrap:anywhere}
+body:is([data-arshif-advanced-shell="vault"],[data-arshif-advanced-shell="bible-history"]) :is(.stats,.course,.card,.module,.school,.skill,.tool,.source,.resource,.detail,.mini,.search-panel,.summary,.notice,.prose,.quiz-card,.quiz-q,.row,.term,.portfolio article,.dossier){border-radius:7px}
+body:is([data-arshif-advanced-shell="vault"],[data-arshif-advanced-shell="bible-history"]) :is(.course-grid,.card-grid,.week-grid,.module-grid,.school-grid,.skill-grid,.tool-grid,.source-grid,.resource-grid){grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:1fr;align-items:stretch}
+body:is([data-arshif-advanced-shell="vault"],[data-arshif-advanced-shell="bible-history"]) :is(.course-grid,.card-grid,.week-grid,.module-grid,.school-grid,.skill-grid,.tool-grid,.source-grid,.resource-grid)>article{grid-column:span 2;min-width:0}
+body:is([data-arshif-advanced-shell="vault"],[data-arshif-advanced-shell="bible-history"]) :is(.course-grid,.card-grid,.week-grid,.module-grid,.school-grid,.skill-grid,.tool-grid,.source-grid,.resource-grid)>article:last-child:nth-child(odd){grid-column:2/span 2}
+body:is([data-arshif-advanced-shell="vault"],[data-arshif-advanced-shell="bible-history"]) :is(.course-actions,.card-actions,.card footer)>:is(button,a){flex:1 1 0;min-width:0;text-align:center;justify-content:center;align-content:center}
+body:is([data-arshif-advanced-shell="vault"],[data-arshif-advanced-shell="bible-history"]) .course-actions .primary{background:var(--hall-cream);color:var(--hall-charcoal)}
+body:is([data-arshif-advanced-shell="vault"],[data-arshif-advanced-shell="bible-history"]) .overlay.show{z-index:2147482999!important}
+body:is([data-arshif-advanced-shell="vault"],[data-arshif-advanced-shell="bible-history"]) .dossier{min-width:0}
+body:is([data-arshif-advanced-shell="vault"],[data-arshif-advanced-shell="bible-history"]) .dossier>div[data-arshif-former-header]{position:sticky;top:0;display:flex;align-items:center;justify-content:space-between;gap:11px;padding:17px;background:#101520;border-bottom:1px solid var(--line);z-index:1}
+body:is([data-arshif-advanced-shell="vault"],[data-arshif-advanced-shell="bible-history"]) .dossier>div[data-arshif-former-header]>div{min-width:0;flex:1}
+body:is([data-arshif-advanced-shell="vault"],[data-arshif-advanced-shell="bible-history"]) .view{scroll-margin-top:calc(var(--vnv-header-top,66px) + 50px)}
+@media(max-width:620px){
+body:is([data-arshif-advanced-shell="vault"],[data-arshif-advanced-shell="bible-history"])>.hero h1{font-size:clamp(32px,9vw,66px)}
+body:is([data-arshif-advanced-shell="vault"],[data-arshif-advanced-shell="bible-history"])>.hero .eyebrow{font-size:clamp(24px,7vw,33px)}
+body:is([data-arshif-advanced-shell="vault"],[data-arshif-advanced-shell="bible-history"])>.hero :is(.hero-actions,.actions){grid-template-columns:1fr;max-width:320px}
+body:is([data-arshif-advanced-shell="vault"],[data-arshif-advanced-shell="bible-history"]) :is(.course-grid,.card-grid,.week-grid,.module-grid,.school-grid,.skill-grid,.tool-grid,.source-grid,.resource-grid){grid-template-columns:minmax(0,1fr);grid-auto-rows:auto}
+body:is([data-arshif-advanced-shell="vault"],[data-arshif-advanced-shell="bible-history"]) :is(.course-grid,.card-grid,.week-grid,.module-grid,.school-grid,.skill-grid,.tool-grid,.source-grid,.resource-grid)>article{grid-column:auto}
+body:is([data-arshif-advanced-shell="vault"],[data-arshif-advanced-shell="bible-history"]) :is(.course-grid,.card-grid,.week-grid,.module-grid,.school-grid,.skill-grid,.tool-grid,.source-grid,.resource-grid)>article:last-child:nth-child(odd){grid-column:auto}
+body:is([data-arshif-advanced-shell="vault"],[data-arshif-advanced-shell="bible-history"])>.tabs .tab{flex-basis:calc(50% - 7px)}
+}
+
+
+/* Preserve light historical-evidence theme and high-contrast instructional labels. */
+body[data-arshif-advanced-shell="bible-history"]{--paper:#F4F0E7;--white:#FFFEFA;background:linear-gradient(180deg,#FFFEFA,#F4F0E7);color:var(--hall-charcoal)}
+body[data-arshif-advanced-shell="bible-history"]>.hero .lead,body[data-arshif-advanced-shell="bible-history"] .arshif-advanced-descriptor{color:var(--hall-charcoal)}
+body[data-arshif-advanced-shell="bible-history"] .code{color:var(--navy)}
+body[data-arshif-advanced-shell="bible-history"] :is(.course,.detail,.mini,.week,.core-panel,.section,.timer,.q,.module,.tool,.skill,.source,.summary,.portfolio article,.posture){background:#FFFEFA;border-radius:7px}
+body[data-arshif-advanced-shell="bible-history"] :is(.qtitle,.qtype,.opt,.ctx h5,.bigidea,.key,.explain){font-size:16px;font-weight:400;overflow-wrap:anywhere}
+body[data-arshif-advanced-shell="bible-history"] .qhead{flex-wrap:wrap}
+body[data-arshif-advanced-shell="bible-history"] .qtype{white-space:normal}
+body[data-arshif-advanced-shell="bible-history"] .timer select{width:100%;max-width:350px}
+body[data-arshif-advanced-shell="bible-history"] :is(.week-grid,.lesson-grid,.context-grid,.two)>*{min-width:0}
+body[data-arshif-advanced-shell="bible-history"] .posture,body[data-arshif-advanced-shell="vault"] .memory-line{font:400 18px/1.7 var(--hall-reading);text-align:left;border-radius:7px}
+body[data-arshif-advanced-shell="vault"] .memory-line{color:var(--hall-cream)}
+body:is([data-arshif-advanced-shell="vault"],[data-arshif-advanced-shell="bible-history"]) .skip:focus{z-index:2147483001}
+@media print{body:is([data-arshif-advanced-shell="vault"],[data-arshif-advanced-shell="bible-history"])>:is(#vnv333NetworkTicker,#vnvTickerAutoPopulate,#vnvHeaderAutoPopulate,.arshif-advanced-crumb,#vnvClassToolsToolbar,#vnvEcosystemUtilityDock,#vnvEcosystemDockToggle){display:none!important}}
