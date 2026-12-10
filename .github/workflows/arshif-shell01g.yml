@@ -1,0 +1,42 @@
+name: ARSHIF Shell 01G
+on:
+  pull_request:
+    paths:
+      - 'halls/literacy-lost-books/index.html'
+      - 'halls/historical-biblical-parallels/index.html'
+      - 'assets/arshif-advanced-hall-shell-v1.css'
+      - 'assets/arshif-vault-history-profile-v1.css'
+      - 'tests/arshif-shell01g.test.mjs'
+      - 'scripts/arshif-shell01g-browser.mjs'
+      - '.github/workflows/arshif-shell01g.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'halls/literacy-lost-books/index.html'
+      - 'halls/historical-biblical-parallels/index.html'
+      - 'assets/arshif-advanced-hall-shell-v1.css'
+      - 'assets/arshif-vault-history-profile-v1.css'
+      - 'tests/arshif-shell01g.test.mjs'
+      - 'scripts/arshif-shell01g-browser.mjs'
+      - '.github/workflows/arshif-shell01g.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test tests/arshif-shell01g.test.mjs
+      - uses: actions/checkout@v4
+        with:
+          repository: vervenveda/vervenveda.github.io
+          ref: 803a0f5c66e953f6968df5296609c547067b8ab5
+          path: vnv-reference
+          sparse-checkout: assets
+          persist-credentials: false
+      - run: node scripts/arshif-shell01g-browser.mjs
