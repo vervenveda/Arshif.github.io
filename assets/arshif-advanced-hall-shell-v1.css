@@ -1,0 +1,72 @@
+/* AR-SHELL01D — common chrome, two independent scholarly themes.
+   Scope strictly to opt-in pages. Existing Hall engines own every action. */
+body[data-arshif-advanced-shell]{margin:0;--hall-cream:#FFFEFA;--hall-charcoal:#243038;--hall-reading:"Brandon Grotesque",Nunito,Arial,sans-serif;--hall-title:Cinzel,Georgia,serif;font:400 18px/1.7 var(--hall-reading)}
+body[data-arshif-advanced-shell] > #vnvTickerAutoPopulate{top:var(--vnv-333-ticker-height,33px)!important}
+body[data-arshif-advanced-shell] > #vnvHeaderAutoPopulate{top:var(--vnv-header-top,66px)!important;background:var(--hall-cream)!important}
+body[data-arshif-advanced-shell] > :is(#vnv333NetworkTicker,#vnvTickerAutoPopulate,#vnvHeaderAutoPopulate){margin:0!important;border-radius:0!important}
+body[data-arshif-advanced-shell] > .arshif-advanced-crumb{background:var(--hall-cream);color:var(--hall-charcoal);padding:4px 12px;text-align:center;font:400 16px/1.5 var(--hall-reading)}
+body[data-arshif-advanced-shell] > .arshif-advanced-crumb a{color:inherit}
+body[data-arshif-advanced-shell="world"] > .ribbon[hidden]{display:none!important}
+body[data-arshif-advanced-shell="world"] > .hero{padding:33px 0;border-radius:7px;background:linear-gradient(140deg,#29251c,#10111b 55%)}
+body[data-arshif-advanced-shell="world"] .hero .eyebrow,
+body[data-arshif-advanced-shell="poetry"] #arshif-poetry-hall .aph-kicker{font:400 33px/1.15 var(--hall-title);text-transform:none;letter-spacing:normal}
+body[data-arshif-advanced-shell="world"] .hero h1,
+body[data-arshif-advanced-shell="poetry"] #arshif-poetry-hall .aph-title{font:400 66px/1.1 var(--hall-title);text-transform:none;letter-spacing:normal;overflow-wrap:anywhere;max-width:1100px}
+body[data-arshif-advanced-shell] .arshif-advanced-descriptor{font:400 24px/1.35 var(--hall-reading);color:#E3CCA0;text-align:center;margin:14px auto}
+body[data-arshif-advanced-shell="world"] .hero .lead,
+body[data-arshif-advanced-shell="poetry"] #arshif-poetry-hall .aph-subtitle{font:400 18px/1.7 var(--hall-reading);max-width:70ch;text-align:left;color:var(--hall-cream)}
+body[data-arshif-advanced-shell="world"] .hero-actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));max-width:900px;margin-inline:auto;grid-auto-rows:1fr}
+body[data-arshif-advanced-shell="poetry"] #arshif-poetry-hall .aph-hero-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-width:700px;margin-inline:auto;grid-auto-rows:1fr}
+body[data-arshif-advanced-shell="world"] .hero-actions .btn,
+body[data-arshif-advanced-shell="poetry"] #arshif-poetry-hall .aph-hero-actions .aph-btn{background:var(--hall-cream);color:var(--hall-charcoal);border:1px solid var(--hall-cream);border-radius:7px;min-height:48px;font:400 16px/1.4 var(--hall-reading);letter-spacing:normal;text-transform:none;justify-content:center;text-align:center}
+body[data-arshif-advanced-shell="world"] > .tabs{position:relative;top:auto}
+body[data-arshif-advanced-shell="poetry"] #arshif-poetry-hall .aph-tabs{position:relative;top:auto}
+body[data-arshif-advanced-shell="world"] :is(.tabs,.hero .stats){border-radius:7px}
+body[data-arshif-advanced-shell="world"] .tabs,
+body[data-arshif-advanced-shell="poetry"] #arshif-poetry-hall .aph-tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:7px}
+body[data-arshif-advanced-shell="world"] .tabs .tab,
+body[data-arshif-advanced-shell="poetry"] #arshif-poetry-hall .aph-tab{flex:0 1 210px;min-height:48px;border-radius:7px;font:400 16px/1.4 var(--hall-reading);white-space:normal;text-align:center}
+body[data-arshif-advanced-shell="world"] main#main,
+body[data-arshif-advanced-shell="poetry"] #arshif-poetry-hall{font:400 18px/1.7 var(--hall-reading)}
+body[data-arshif-advanced-shell="world"] :is(main#main,.dossier) :is(p,li),
+body[data-arshif-advanced-shell="poetry"] #arshif-poetry-hall :is(main,aside,.aph-dossier) :is(p,li){font-size:18px;line-height:1.7;font-weight:400;text-align:left;overflow-wrap:anywhere}
+body[data-arshif-advanced-shell="world"] :is(main#main,.dossier) :is(h2,h3),
+body[data-arshif-advanced-shell="poetry"] #arshif-poetry-hall :is(main,aside,.aph-dossier) :is(h2,h3){font-family:var(--hall-title);font-weight:400;text-align:center;overflow-wrap:anywhere}
+body[data-arshif-advanced-shell="world"] :is(.stat span,.notice,.path-card .label,.mini-panel span,.work-card .meta,.tag,.module .num,.module label,.source .type,.source a,.summary,.tool-output,.theme,.fact,.ribbon-label,.dossier-head p,.paper-panel h3),
+body[data-arshif-advanced-shell="poetry"] #arshif-poetry-hall :is(.aph-stat,.aph-chip,.aph-course-code,.aph-course-foot,.aph-detail-mini span,.aph-summary,.aph-count,.aph-meta,.aph-ribbon,.aph-output,.aph-research-out,.aph-quiz-option){font-size:16px;line-height:1.5;font-weight:400;overflow-wrap:anywhere}
+body[data-arshif-advanced-shell="world"] :is(main#main,.dossier) :is(button,select,input:not([type=checkbox]):not([type=radio]),textarea),
+body[data-arshif-advanced-shell="poetry"] #arshif-poetry-hall :is(button,select,input:not([type=checkbox]):not([type=radio]),textarea){font:400 16px/1.4 var(--hall-reading);border-radius:7px;max-width:100%;min-width:0}
+body[data-arshif-advanced-shell="world"] :is(main#main,.dossier) button,
+body[data-arshif-advanced-shell="poetry"] #arshif-poetry-hall button{min-height:44px;white-space:normal;overflow-wrap:anywhere}
+body[data-arshif-advanced-shell="world"] .path-card button{background:#FFFEFA;color:#243038;border-color:var(--accent)}
+body[data-arshif-advanced-shell="world"] :is(.path-card,.path-detail,.mini-panel,.work-card,.module,.skill,.tool,.source,.portfolio-card,.controls,.summary,.dossier,.paper-panel,.notice),
+body[data-arshif-advanced-shell="poetry"] #arshif-poetry-hall :is(.aph-shell,.aph-card,.aph-course-card,.aph-course-detail,.aph-module,.aph-skill,.aph-side-card,.aph-research-tool,.aph-tool,.aph-dossier,.aph-term,.aph-source,.aph-quiz-card,.aph-printbox,.aph-prose-bridge,.aph-detail-mini){border-radius:7px}
+body[data-arshif-advanced-shell="world"] :is(.path-grid,.module-grid,.skill-grid,.source-grid,.work-grid),
+body[data-arshif-advanced-shell="poetry"] #arshif-poetry-hall :is(.aph-card-grid,.aph-course-grid,.aph-skill-grid){grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:1fr;align-items:stretch}
+body[data-arshif-advanced-shell="world"] :is(.path-grid,.module-grid,.skill-grid,.source-grid,.work-grid)>article,
+body[data-arshif-advanced-shell="poetry"] #arshif-poetry-hall :is(.aph-card-grid,.aph-course-grid,.aph-skill-grid)>article{grid-column:span 2;min-width:0}
+body[data-arshif-advanced-shell="world"] :is(.path-grid,.module-grid,.skill-grid,.source-grid,.work-grid)>article:last-child:nth-child(odd),
+body[data-arshif-advanced-shell="poetry"] #arshif-poetry-hall :is(.aph-card-grid,.aph-course-grid,.aph-skill-grid)>article:last-child:nth-child(odd){grid-column:2/span 2}
+body[data-arshif-advanced-shell="world"] .work-actions{grid-template-columns:repeat(2,minmax(0,1fr))}
+body[data-arshif-advanced-shell="world"] .work-actions .fav-work{width:100%}
+body[data-arshif-advanced-shell="world"] .module footer{flex-wrap:wrap}
+body[data-arshif-advanced-shell="world"] .module select{width:100%}
+body[data-arshif-advanced-shell="poetry"] #arshif-poetry-hall .aph-grid-layout{grid-template-columns:minmax(230px,320px) minmax(0,1fr)}
+body[data-arshif-advanced-shell="poetry"] #arshif-poetry-hall .aph-main{min-width:0}
+body[data-arshif-advanced-shell="poetry"] #arshif-poetry-hall .aph-card-actions .aph-btn{flex:1 1 0;justify-content:center;text-align:center}
+body[data-arshif-advanced-shell="poetry"] #arshif-poetry-hall .aph-count{white-space:normal}
+body[data-arshif-advanced-shell="poetry"] #arshif-poetry-hall{padding-top:0}
+body[data-arshif-advanced-shell="world"] .overlay.open{z-index:2147482998!important}
+body[data-arshif-advanced-shell="world"] .dossier.open,
+body[data-arshif-advanced-shell="poetry"] #arshif-poetry-hall .aph-dossier-backdrop.show{z-index:2147482999!important}
+body[data-arshif-advanced-shell] > :is(.footer,.arshif-advanced-footer){background:var(--hall-charcoal);color:var(--hall-cream);font:400 14px/1.7 var(--hall-reading);text-align:center;padding:24px 16px 110px}
+body[data-arshif-advanced-shell] :is(.chamber,.aph-view){scroll-margin-top:calc(var(--vnv-header-top,66px) + 50px)}
+@media(max-width:860px){body[data-arshif-advanced-shell="poetry"] #arshif-poetry-hall .aph-grid-layout{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:620px){
+ body[data-arshif-advanced-shell="world"] .hero h1,body[data-arshif-advanced-shell="poetry"] #arshif-poetry-hall .aph-title{font-size:clamp(32px,9vw,66px)}
+ body[data-arshif-advanced-shell="world"] .hero .eyebrow,body[data-arshif-advanced-shell="poetry"] #arshif-poetry-hall .aph-kicker{font-size:clamp(24px,7vw,33px)}
+ body[data-arshif-advanced-shell="world"] .hero-actions,body[data-arshif-advanced-shell="poetry"] #arshif-poetry-hall .aph-hero-actions{grid-template-columns:1fr;max-width:320px}
+ body[data-arshif-advanced-shell="world"] :is(.path-grid,.module-grid,.skill-grid,.source-grid,.work-grid),body[data-arshif-advanced-shell="poetry"] #arshif-poetry-hall :is(.aph-card-grid,.aph-course-grid,.aph-skill-grid){grid-template-columns:minmax(0,1fr);grid-auto-rows:auto}
+ body[data-arshif-advanced-shell="world"] :is(.path-grid,.module-grid,.skill-grid,.source-grid,.work-grid)>article,body[data-arshif-advanced-shell="world"] :is(.path-grid,.module-grid,.skill-grid,.source-grid,.work-grid)>article:last-child:nth-child(odd),body[data-arshif-advanced-shell="poetry"] #arshif-poetry-hall :is(.aph-card-grid,.aph-course-grid,.aph-skill-grid)>article,body[data-arshif-advanced-shell="poetry"] #arshif-poetry-hall :is(.aph-card-grid,.aph-course-grid,.aph-skill-grid)>article:last-child:nth-child(odd){grid-column:auto}
+ body[data-arshif-advanced-shell="world"] .tabs .tab,body[data-arshif-advanced-shell="poetry"] #arshif-poetry-hall .aph-tab{flex-basis:calc(50% - 7px)}
+}

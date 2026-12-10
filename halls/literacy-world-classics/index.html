@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="ARSHIF Khaemenes Academy World Classics & Humanities Hall — an all-ages world literature archive with formal high-school through university curriculum pathways.">
 <meta name="color-scheme" content="dark">
-<title>Khaemenes Academy · ARSHIF World Classics & Humanities Hall</title>
+<title>Verve N Veda · ARSHIF World Classics & Humanities Hall</title>
 <style>
 :root{
   --bg:#07080d;--panel:#10131d;--panel2:#161b28;--ink:#f6eedb;--muted:#b8b0a0;
@@ -202,18 +202,22 @@ button{cursor:pointer}
   html{scroll-behavior:auto}.ribbon-track{animation:none!important}*{transition:none!important}
 }
 </style>
-  <script src="/Arshif.github.io/assets/arshif-global-standard-v1.js" defer data-arshif-global-standard="16-33-66-chrome-semantics"></script>
+  
+<link rel="stylesheet" href="https://vervenveda.com/assets/vnv-core-toolbar-pilot.css">
+<link rel="stylesheet" href="../../assets/arshif-advanced-hall-shell-v1.css">
 </head>
-<body>
+<body data-arshif-advanced-shell="world" data-vnv-core-toolbar-pilot="v1">
+<nav class="arshif-advanced-crumb" aria-label="Breadcrumb"><a href="https://vervenveda.com/">Verve N Veda</a> / <a href="../../">ARSHIF</a> / <a href="../">The Halls</a> / World Classics</nav>
 <a class="skip" href="#main">Skip to Hall content</a>
 
-<div class="ribbon" aria-hidden="true"><div class="ribbon-track" id="ribbonTrack"></div></div>
+<div class="ribbon" aria-hidden="true" hidden><div class="ribbon-track" id="ribbonTrack"></div></div>
 
 <section class="hero" data-arshif-former-header="true">
   <div class="shell">
-    <p class="eyebrow">ARSHIF · Khaemenes Academy</p>
-    <h1>World Classics & Humanities Hall</h1>
-    <p class="lead">
+    <p class="eyebrow" data-i18n-public data-i18n-domain="research">Verve N Veda</p>
+    <h1 data-i18n-public data-i18n-domain="research">World Classics & Humanities Hall</h1>
+    <p class="arshif-advanced-descriptor" data-i18n-public data-i18n-domain="research">Literature · Philosophy · World Thought</p>
+    <p class="lead" data-i18n-public data-i18n-domain="research">
       An all-ages archive of literature, philosophy, drama, poetry, epic, oral tradition,
       testimony, and world thought—with optional formal study pathways aligned from
       high-school literary analysis through advanced undergraduate humanities research.
@@ -242,7 +246,7 @@ button{cursor:pointer}
   <button class="tab" data-tab="portfolio">📜 Portfolio & Progress</button>
 </nav>
 
-<main class="main" id="main">
+<main class="main" id="main" data-i18n-ignore data-i18n-no-online>
   <div class="shell">
     <section class="chamber active" id="pathways">
       <div class="heading">
@@ -357,7 +361,7 @@ button{cursor:pointer}
 </main>
 
 <div class="overlay" id="overlay" aria-hidden="true"></div>
-<section class="dossier" id="dossier" role="dialog" aria-modal="true" aria-labelledby="dossierTitle">
+<section class="dossier" id="dossier" data-i18n-ignore data-i18n-no-online role="dialog" aria-modal="true" aria-labelledby="dossierTitle">
   <div class="dossier-head" id="dossierHead">
     <div><h2 id="dossierTitle">Dossier</h2><p id="dossierSub"></p></div>
     <button class="close" id="closeDossier" type="button" aria-label="Close dossier">×</button>
@@ -714,9 +718,27 @@ renderRibbon();renderTabs();renderPathways();renderFilters();renderLibrary();ren
 })();
 </script>
 
+<script src="https://vervenveda.com/assets/vnv-header-autopopulate.js"></script>
 <script src="https://vervenveda.com/assets/vnv-333-ticker.js"></script>
 <script src="https://vervenveda.com/assets/vnv-ticker-autopopulate.js" data-vnv-ticker-autopopulate></script>
-<script>VNV_TICKER.autoPopulate({label:"World Classics Quick Links",max:14});</script>
+<script>VNV_TICKER.autoPopulate({before:".arshif-advanced-crumb",label:"World Classics Quick Links",links:[{"label":"Arshif Home","href":"https://vervenveda.com/Arshif.github.io/"},{"label":"All Halls","href":"https://vervenveda.com/Arshif.github.io/halls/"},{"label":"Reading Room","href":"https://vervenveda.com/Arshif.github.io/halls/Reading_room_index.html"},{"label":"Reading Catalogue","href":"https://vervenveda.com/Arshif.github.io/catalog/"},{"label":"Close-Reading Lab","href":"https://vervenveda.com/Arshif.github.io/tools/close-reading-annotation-lab/"},{"label":"Field Lab","href":"https://vervenveda.com/Arshif.github.io/tools/field-lab/"},{"label":"PROSE Editing Suite","href":"https://vervenveda.com/proresource_hub.github.io/#prose"}]});VNV333Ticker.mount();VNV_HEADER.mount({title:"Verve N Veda",subtitle:"",icon:"V",home:"https://vervenveda.com/",replaceLegacy:false,actions:[]});</script>
+<script src="https://vervenveda.com/assets/khaemenes-campus-phrases.js" defer></script>
+<script src="https://vervenveda.com/assets/khaemenes-interlingual-core.js" defer></script>
+<script src="https://vervenveda.com/Khaemenes_Linguistics.github.io/assets/khaemenes-translator-loader.js?v=1.1.1" defer></script>
+<script src="https://vervenveda.com/assets/vnv-language.js?v=20261203-universal-rc12" defer></script>
+<script id="arshif-advanced-tools">
+window.KhaemenesClassToolsConfigV1=Object.freeze({
+ id:"arshif-world-hall",toggleLabel:"Tools",ariaLabel:"Hall study tools",
+ tools:[{"type":"action","label":"Library","sub":"Library","action":"library"},{"type":"action","label":"Pathways","sub":"Pathways","action":"pathways"},{"type":"action","label":"Curriculum","sub":"Curriculum","action":"curriculum"},{"type":"action","label":"Skills","sub":"Skills","action":"skills"},{"type":"action","label":"Research","sub":"Research","action":"studio"},{"type":"action","label":"Portfolio","sub":"Portfolio","action":"portfolio"}],
+ actions:Object.fromEntries(["library","pathways","curriculum","skills","studio","portfolio"].map(target=>[target,({setOpen})=>{
+  setOpen(false);
+  const tab=document.querySelector('#tabs [data-tab="'+target+'"]');
+  if(tab){tab.click();tab.focus({preventScroll:true});document.getElementById(target)?.scrollIntoView({block:"start"});}
+ }]))
+});
+</script>
+<script src="https://vervenveda.com/assets/vnv-class-tools-toolbar.js?v=1.6.3"></script>
 <script src="https://vervenveda.com/assets/vnv-ecosystem-toolbar.js"></script>
+<script src="https://vervenveda.com/assets/vnv-core-toolbar-pilot.js"></script>
 </body>
 </html>
