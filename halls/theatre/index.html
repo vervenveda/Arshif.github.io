@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="ARSHIF Khaemenes Academy Theatre Hall — global play archive and Theatre 101–603 from middle school through graduate-style practice and research.">
-<title>Khaemenes Academy · ARSHIF Theatre Hall 101–603</title>
+<title>Verve N Veda · ARSHIF Theatre Hall 101–603</title>
 <style>
 :root{
  --ink:#f7f0df;--muted:#cfc2a6;--dim:#938771;--gold:#d9b878;--gold2:#b98b42;--red:#7f2735;
@@ -37,14 +37,18 @@ main{padding:55px 0 66px}.view{display:none}.view.active{display:block}.heading{
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{body{background:#fff;color:#111}.tabs,.hero-actions,.btn,.overlay,.search-panel{display:none!important}.view{display:none!important}#view-progress{display:block!important}.portfolio article{background:#fff;border:1px solid #888}.portfolio *{color:#111!important}}
 </style>
-  <script src="/Arshif.github.io/assets/arshif-global-standard-v1.js" defer data-arshif-global-standard="16-33-66-chrome-semantics"></script>
+  
+<link rel="stylesheet" href="https://vervenveda.com/assets/vnv-core-toolbar-pilot.css">
+<link rel="stylesheet" href="../../assets/arshif-advanced-hall-shell-v1.css">
 </head>
-<body>
+<body data-arshif-advanced-shell="theatre" data-vnv-core-toolbar-pilot="v1">
+<nav class="arshif-advanced-crumb" aria-label="Breadcrumb"><a href="https://vervenveda.com/">Verve N Veda</a> / <a href="../../">ARSHIF</a> / <a href="../">The Halls</a> / Theatre</nav>
 <a class="skip" href="#main">Skip to Theatre Hall content</a>
 <section class="hero" data-arshif-former-header="true"><div class="shell">
-<p class="eyebrow">ARSHIF · Khaemenes Academy</p>
-<h1>Theatre Hall · Performance Archive & Living Scriptorium · 101–603</h1>
-<p class="lead">A world theatre archive and complete learning ladder for dramatic literature, acting, directing, playwriting, dramaturgy, devising, design, stage management, production, research, rights, consent, safety, and public performance practice.</p>
+<p class="eyebrow" data-i18n-public data-i18n-domain="research">Verve N Veda</p>
+<h1 data-i18n-public data-i18n-domain="research">Theatre Hall</h1>
+<p class="arshif-advanced-descriptor" data-i18n-public data-i18n-domain="research">Performance Archive & Living Scriptorium · Theatre 101–603</p>
+<p class="lead" data-i18n-public data-i18n-domain="research">A world theatre archive and complete learning ladder for dramatic literature, acting, directing, playwriting, dramaturgy, devising, design, stage management, production, research, rights, consent, safety, and public performance practice.</p>
 <div class="hero-actions"><button class="btn gold" data-go="ladder">Choose Theatre 101–603</button><button class="btn" data-go="archive">Explore 91 Play Cards</button><button class="btn" data-go="modules">Open 33 Resource Modules</button><a class="btn" href="https://vervenveda.com/proresource_hub.github.io/#prose" target="_blank" rel="noopener">Open PROSE Editing Suite</a></div>
 <div class="stats"><div class="stat"><strong>91</strong><span>plays & performance pathways</span></div><div class="stat"><strong>18</strong><span>courses · 101 through 603</span></div><div class="stat"><strong>33</strong><span>theatre resource modules</span></div><div class="stat"><strong>11</strong><span>theatre competencies</span></div></div>
 </div></section>
@@ -53,7 +57,7 @@ main{padding:55px 0 66px}.view{display:none}.view.active{display:block}.heading{
 <button class="tab active" data-view="ladder">Course Ladder</button><button class="tab" data-view="archive">Global Play Archive</button><button class="tab" data-view="modules">Resource Modules</button><button class="tab" data-view="skills">Competencies</button><button class="tab" data-view="scriptorium">Living Scriptorium</button><button class="tab" data-view="research">Research Studio</button><button class="tab" data-view="resources">Script & Research Library</button><button class="tab" data-view="timeline">Timeline & Glossary</button><button class="tab" data-view="quiz">Quiz Chamber</button><button class="tab" data-view="notes">Theatre Notebook</button><button class="tab" data-view="progress">Portfolio & Progress</button>
 </nav>
 
-<main id="main"><div class="shell">
+<main id="main" data-i18n-ignore data-i18n-no-online><div class="shell">
 <section class="view active" id="view-ladder"><div class="heading"><p class="kicker">ARSHIF</p><h2>Eighteen Theatre Pathways</h2><p class="arshif-section-description">From first ensemble work to thesis-level theatre practice.</p><p>101–103 build story, ensemble, world-theatre literacy and script-to-stage practice. 201–303 move through high-school Proficient, Accomplished and Advanced work. 401–603 progress into theatre history, performance, directing, design, dramaturgy, production, new work, research and capstone practice.</p></div><div class="notice"><strong>Course-numbering boundary:</strong> Theatre 101–603 are internal Khaemenes course codes. They do not automatically confer IB, Cambridge, college-transfer, graduate, professional, accreditation or transcript credit.</div><div class="course-grid" id="courseGrid"></div><div class="detail" id="courseDetail"></div><div class="detail"><span class="code">REHEARSAL SAFETY</span><h3>Artistic risk is not the same thing as physical risk.</h3><p style="max-width:666px;margin:14px auto;color:var(--muted);font-size:10px">The Hall may help plan safe discussion, ordinary rehearsal structure and low-risk exercises. Combat, weapons, falls, lifts, rigging, pyrotechnics, intimacy choreography and other specialized physical work require appropriate trained supervision and venue-specific safety practice.</p></div><div class="detail"><span class="code">PROSE BRIDGE</span><h3>Develop scripts, dramaturgy and theatre research in PROSE.</h3><textarea class="prosebox" id="proseDraft" placeholder="Scene, monologue, dramaturgy note, design rationale, research section, thesis reflection…"></textarea><div class="actions"><button class="btn gold" id="copyOpenProse">Copy Draft + Open PROSE</button><a class="btn" href="https://vervenveda.com/proresource_hub.github.io/#prose" target="_blank" rel="noopener">Open PROSE</a></div></div></section>
 
 <section class="view" id="view-archive"><div class="heading"><p class="kicker">ARSHIF</p><h2>Global Play Archive</h2><p class="arshif-section-description">Ninety-one plays, traditions and discovery pathways.</p><p>The original archive is preserved. The permanent sidebar is not: search and filters are now centered above a symmetrical play grid.</p></div><div class="search-panel"><input id="search" placeholder="Search plays, playwrights, cultures, genres, themes…"><div class="chips" id="filters"></div><div class="actions"><button class="btn" id="randomPlay">Random Dossier</button><button class="btn" id="resetFilters">Reset Filters</button></div></div><div class="play-grid" id="plays"></div></section>
@@ -77,7 +81,7 @@ main{padding:55px 0 66px}.view{display:none}.view.active{display:block}.heading{
 <section class="view" id="view-progress"><div class="heading"><p class="kicker">ARSHIF</p><h2>Portfolio & Progress</h2><p class="arshif-section-description">A local record of theatre practice.</p><p>Legacy progress, favorites and dossier notes are preserved; new 101–603 course and competency progress is added inside the same browser-local state.</p></div><div class="portfolio"><article><h3>Course Ladder</h3><p id="courseProgress"></p><div class="chips" id="courseChips"></div></article><article><h3>Resource Modules</h3><p id="moduleProgress"></p></article><article><h3>Competency Snapshot</h3><p id="portfolioSkills"></p><div class="actions"><button class="btn gold" id="copySnapshot">Copy Mentor / NAIB Snapshot</button><button class="btn" id="downloadPortfolio">Download Portfolio JSON</button></div></article><article><h3>Archive & Notebook</h3><p id="archiveProgress"></p><div class="actions"><button class="btn" id="printProgress">Print</button><button class="btn" id="clearNewProgress">Clear New 101–603 Progress</button></div></article></div></section>
 </div></main>
 
-<div class="overlay" id="overlay"><article class="dossier"><div data-arshif-former-header="true"><div><div class="code" id="dossierMeta"></div><h2 id="dossierTitle"></h2></div><button class="btn" id="closeDossier">Close</button></div><div class="dossier-body" id="dossierBody"></div></article></div>
+<div class="overlay" id="overlay" data-i18n-ignore data-i18n-no-online><article class="dossier" role="dialog" aria-modal="true" aria-labelledby="dossierTitle"><div data-arshif-former-header="true"><div><div class="code" id="dossierMeta"></div><h2 id="dossierTitle"></h2></div><button class="btn" id="closeDossier">Close</button></div><div class="dossier-body" id="dossierBody"></div></article></div>
 <footer class="footer">ARSHIF · Khaemenes Academy Theatre Hall · Performance Archive · Living Scriptorium · Theatre 101–603 · verify rights before performance</footer>
 
 <script>
@@ -128,9 +132,27 @@ renderCourses();renderFilters();renderPlays();renderModules();renderSkills();ren
 })();
 </script>
 
+<script src="https://vervenveda.com/assets/vnv-header-autopopulate.js"></script>
 <script src="https://vervenveda.com/assets/vnv-333-ticker.js"></script>
 <script src="https://vervenveda.com/assets/vnv-ticker-autopopulate.js" data-vnv-ticker-autopopulate></script>
-<script>VNV_TICKER.autoPopulate({label:"Theatre Hall Quick Links",max:14});</script>
+<script>VNV_TICKER.autoPopulate({before:".arshif-advanced-crumb",label:"Theatre Hall Quick Links",links:[{"label":"Arshif Home","href":"https://vervenveda.com/Arshif.github.io/"},{"label":"All Halls","href":"https://vervenveda.com/Arshif.github.io/halls/"},{"label":"Reading Room","href":"https://vervenveda.com/Arshif.github.io/halls/Reading_room_index.html"},{"label":"Reading Catalogue","href":"https://vervenveda.com/Arshif.github.io/catalog/"},{"label":"Close-Reading Lab","href":"https://vervenveda.com/Arshif.github.io/tools/close-reading-annotation-lab/"},{"label":"Field Lab","href":"https://vervenveda.com/Arshif.github.io/tools/field-lab/"},{"label":"PROSE Editing Suite","href":"https://vervenveda.com/proresource_hub.github.io/#prose"}]});VNV333Ticker.mount();VNV_HEADER.mount({title:"Verve N Veda",subtitle:"",icon:"V",home:"https://vervenveda.com/",replaceLegacy:false,actions:[]});</script>
+<script src="https://vervenveda.com/assets/khaemenes-campus-phrases.js" defer></script>
+<script src="https://vervenveda.com/assets/khaemenes-interlingual-core.js" defer></script>
+<script src="https://vervenveda.com/Khaemenes_Linguistics.github.io/assets/khaemenes-translator-loader.js?v=1.1.1" defer></script>
+<script src="https://vervenveda.com/assets/vnv-language.js?v=20261203-universal-rc12" defer></script>
+<script id="arshif-advanced-tools">
+window.KhaemenesClassToolsConfigV1=Object.freeze({
+ id:"arshif-theatre-hall",toggleLabel:"Tools",ariaLabel:"Theatre Hall study tools",
+ tools:[{"type":"action","label":"Archive","sub":"Archive","action":"archive"},{"type":"action","label":"Courses","sub":"Courses","action":"ladder"},{"type":"action","label":"Modules","sub":"Modules","action":"modules"},{"type":"action","label":"Scriptorium","sub":"Scriptorium","action":"scriptorium"},{"type":"action","label":"Research","sub":"Research","action":"research"},{"type":"action","label":"Notebook","sub":"Notebook","action":"notes"}],
+ actions:Object.fromEntries(["archive","ladder","modules","scriptorium","research","notes"].map(target=>[target,({setOpen})=>{
+  setOpen(false);
+  const tab=document.querySelector('#tabs [data-view="'+target+'"]');
+  if(tab){tab.click();tab.focus({preventScroll:true});document.getElementById('view-'+target)?.scrollIntoView({block:"start"});}
+ }]))
+});
+</script>
+<script src="https://vervenveda.com/assets/vnv-class-tools-toolbar.js?v=1.6.3"></script>
 <script src="https://vervenveda.com/assets/vnv-ecosystem-toolbar.js"></script>
+<script src="https://vervenveda.com/assets/vnv-core-toolbar-pilot.js"></script>
 </body>
 </html>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="ARSHIF Khaemenes Academy Philosophy Hall — world philosophy archive and Philosophy 101–603 course ladder from middle school through graduate-style independent study.">
-<title>Khaemenes Academy · ARSHIF Philosophy Hall 101–603</title>
+<title>Verve N Veda · ARSHIF Philosophy Hall 101–603</title>
 <style>
 :root{
   --bg:#05070d;--bg2:#0b0f19;--panel:#101520;--ink:#f7f0df;--muted:#cfc1a4;--dim:#968b75;
@@ -62,15 +62,19 @@ main{padding:55px 0 66px}.view{display:none}.view.active{display:block}.heading{
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 @media print{body{background:#fff;color:#111}.tabs,.hero-actions,.btn,.overlay{display:none!important}.hero{padding:20px 0;border:0}.hero *,.heading *,.portfolio *{color:#111!important}.view{display:none!important}#view-progress{display:block!important}.portfolio article{border:1px solid #888;background:#fff}}
 </style>
-  <script src="/Arshif.github.io/assets/arshif-global-standard-v1.js" defer data-arshif-global-standard="16-33-66-chrome-semantics"></script>
+  
+<link rel="stylesheet" href="https://vervenveda.com/assets/vnv-core-toolbar-pilot.css">
+<link rel="stylesheet" href="../../assets/arshif-advanced-hall-shell-v1.css">
 </head>
-<body>
+<body data-arshif-advanced-shell="philosophy" data-vnv-core-toolbar-pilot="v1">
+<nav class="arshif-advanced-crumb" aria-label="Breadcrumb"><a href="https://vervenveda.com/">Verve N Veda</a> / <a href="../../">ARSHIF</a> / <a href="../">The Halls</a> / Philosophy</nav>
 <a class="skip" href="#main">Skip to Hall content</a>
 <section class="hero" data-arshif-former-header="true">
   <div class="shell">
-    <p class="eyebrow">ARSHIF · Khaemenes Academy</p>
-    <h1>Philosophy Hall · World Wisdom · 101–603</h1>
-    <p class="lead">A centered world-philosophy archive and complete learning ladder: middle-school wonder and reasoning, high-school argument and comparative wisdom, advanced philosophical analysis, undergraduate breadth and depth, and graduate-style independent scholarship.</p>
+    <p class="eyebrow" data-i18n-public data-i18n-domain="research">Verve N Veda</p>
+    <h1 data-i18n-public data-i18n-domain="research">Philosophy Hall</h1>
+<p class="arshif-advanced-descriptor" data-i18n-public data-i18n-domain="research">World Wisdom · Philosophy 101–603</p>
+    <p class="lead" data-i18n-public data-i18n-domain="research">A centered world-philosophy archive and complete learning ladder: middle-school wonder and reasoning, high-school argument and comparative wisdom, advanced philosophical analysis, undergraduate breadth and depth, and graduate-style independent scholarship.</p>
     <div class="hero-actions"><button class="btn gold" data-go="ladder">Choose Philosophy Course</button><button class="btn" data-go="atlas">Explore 84 Thinkers</button><button class="btn" data-go="modules">Open 40 Resource Modules</button><a class="btn" href="https://vervenveda.com/proresource_hub.github.io/#prose" target="_blank" rel="noopener">Open PROSE Editing Suite</a></div>
     <div class="stats"><div class="stat"><strong>84</strong><span>thinkers & wisdom keepers</span></div><div class="stat"><strong>18</strong><span>courses · 101 through 603</span></div><div class="stat"><strong>40</strong><span>original modules preserved</span></div><div class="stat"><strong>11</strong><span>philosophy competencies</span></div></div>
   </div>
@@ -91,7 +95,7 @@ main{padding:55px 0 66px}.view{display:none}.view.active{display:block}.heading{
   <button class="tab" data-view="progress">Portfolio & Progress</button>
 </nav>
 
-<main id="main"><div class="shell">
+<main id="main" data-i18n-ignore data-i18n-no-online><div class="shell">
 <section class="view active" id="view-ladder">
   <div class="heading"><p class="kicker">ARSHIF</p><h2>Eighteen Course Pathways</h2><p class="arshif-section-description">One Philosophy Hall that grows with the learner.</p><p>101–103 build questions, concepts, evidence, dialogue, and world-philosophy foundations. 201–303 increase argument, counterargument, research, contemporary issues, and independent voice. 401–603 move into undergraduate depth, scholarly conversation, advanced method, and thesis-level independent work.</p></div>
   <div class="notice"><strong>Course-numbering boundary:</strong> Khaemenes 101–603 codes describe internal rigor and sequencing. They do not automatically confer AP, IB, Cambridge, college-transfer, graduate, accreditation, or transcript credit.</div>
@@ -164,7 +168,7 @@ main{padding:55px 0 66px}.view{display:none}.view.active{display:block}.heading{
 </section>
 </div></main>
 
-<div class="overlay" id="overlay"><article class="dossier"><div data-arshif-former-header="true"><div><div class="code" id="dossierMeta"></div><h2 id="dossierTitle"></h2></div><button class="btn" id="closeDossier">Close</button></div><div class="dossier-body" id="dossierBody"></div></article></div>
+<div class="overlay" id="overlay" data-i18n-ignore data-i18n-no-online><article class="dossier" role="dialog" aria-modal="true" aria-labelledby="dossierTitle"><div data-arshif-former-header="true"><div><div class="code" id="dossierMeta"></div><h2 id="dossierTitle"></h2></div><button class="btn" id="closeDossier">Close</button></div><div class="dossier-body" id="dossierBody"></div></article></div>
 <footer class="footer">ARSHIF · Khaemenes Academy Philosophy Hall · World Wisdom · Philosophy 101–603 · centered local-first scholarship · PROSE writing bridge</footer>
 
 <script>
@@ -218,7 +222,7 @@ function renderQuiz(){$("#quizForm").innerHTML=HALL.quizzes.map((q,i)=>`<article
 $("#quizForm").onsubmit=e=>{e.preventDefault();let score=0;HALL.quizzes.forEach((q,i)=>{const v=document.querySelector(`input[name="q${i}"]:checked`),why=$(`#why${i}`),ok=v&&Number(v.value)===q.answer;if(ok)score++;why.style.display="block";why.textContent=(ok?"✓ Correct. ":"✦ Review. ")+q.why});$("#quizResult").innerHTML=`<strong>Score: ${score} / ${HALL.quizzes.length}</strong><br>Use the explanations to revisit modules and strengthen your philosophical map.`}
 
 function renderJournal(){$("#journal").value=generalNotes;$("#journal").oninput=e=>{generalNotes=e.target.value;set("aph_general_notes",generalNotes)}}
-function openDossier(type,id){const item=type==="module"?HALL.modules.find(m=>m.id===id):HALL.thinkers.find(p=>p.id===id);if(!item)return;currentDossier={type,id};const key=`aph_dossier_note_${type}_${id}`,note=get(key,"");$("#dossierTitle").textContent=type==="module"?item.title:item.name;$("#dossierMeta").textContent=type==="module"?`${item.era} · ${item.branch} · ${item.tradition}`:`${item.culture} · ${item.dates} · ${item.branch}`;if(type==="module"){$("#dossierBody").innerHTML=`<h3>Context</h3><p>${esc(item.dossier)}</p><h3>Essential Questions</h3><ul>${item.questions.map(x=>`<li>${esc(x)}</li>`).join("")}</ul><h3>Key Ideas</h3><ul>${item.keyIdeas.map(x=>`<li>${esc(x)}</li>`).join("")}</ul><h3>Core Texts / Traditions</h3><ul>${item.texts.map(x=>`<li>${esc(x)}</li>`).join("")}</ul><h3>Study Practice</h3><p>${esc(item.practice)}</p><h3>Reading Links</h3><div class="links">${item.links.map(l=>`<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join("")}</div><h3>Personal Note</h3><textarea class="dossier-note-field">${esc(note)}</textarea><div class="hero-actions"><button class="btn gold" class="save-dossier-note">Save Local Note</button><a class="btn" href="${HALL.proseUrl}" target="_blank" rel="noopener">Open PROSE</a></div>`}else{$("#dossierBody").innerHTML=`<h3>Overview</h3><p>${esc(item.summary)}</p><h3>Key Ideas / Contributions</h3><ul>${(item.keyIdeas||[]).map(x=>`<li>${esc(x)}</li>`).join("")}</ul><h3>Texts / Sources</h3><ul>${(item.texts||[]).map(x=>`<li>${esc(x)}</li>`).join("")}</ul><h3>Research Links</h3><div class="links">${(item.links||[]).map(l=>`<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join("")}</div><h3>Personal Note</h3><textarea class="dossier-note-field">${esc(note)}</textarea><div class="hero-actions"><button class="btn gold" class="save-dossier-note">Save Local Note</button></div>`}$("#overlay").classList.add("show");$(".save-dossier-note").onclick=()=>set(key,$(".dossier-note-field").value)}
+function openDossier(type,id){const item=type==="module"?HALL.modules.find(m=>m.id===id):HALL.thinkers.find(p=>p.id===id);if(!item)return;currentDossier={type,id};const key=`aph_dossier_note_${type}_${id}`,note=get(key,"");$("#dossierTitle").textContent=type==="module"?item.title:item.name;$("#dossierMeta").textContent=type==="module"?`${item.era} · ${item.branch} · ${item.tradition}`:`${item.culture} · ${item.dates} · ${item.branch}`;if(type==="module"){$("#dossierBody").innerHTML=`<h3>Context</h3><p>${esc(item.dossier)}</p><h3>Essential Questions</h3><ul>${item.questions.map(x=>`<li>${esc(x)}</li>`).join("")}</ul><h3>Key Ideas</h3><ul>${item.keyIdeas.map(x=>`<li>${esc(x)}</li>`).join("")}</ul><h3>Core Texts / Traditions</h3><ul>${item.texts.map(x=>`<li>${esc(x)}</li>`).join("")}</ul><h3>Study Practice</h3><p>${esc(item.practice)}</p><h3>Reading Links</h3><div class="links">${item.links.map(l=>`<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join("")}</div><h3>Personal Note</h3><textarea class="dossier-note-field">${esc(note)}</textarea><div class="hero-actions"><button class="btn gold save-dossier-note">Save Local Note</button><a class="btn" href="${HALL.proseUrl}" target="_blank" rel="noopener">Open PROSE</a></div>`}else{$("#dossierBody").innerHTML=`<h3>Overview</h3><p>${esc(item.summary)}</p><h3>Key Ideas / Contributions</h3><ul>${(item.keyIdeas||[]).map(x=>`<li>${esc(x)}</li>`).join("")}</ul><h3>Texts / Sources</h3><ul>${(item.texts||[]).map(x=>`<li>${esc(x)}</li>`).join("")}</ul><h3>Research Links</h3><div class="links">${(item.links||[]).map(l=>`<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join("")}</div><h3>Personal Note</h3><textarea class="dossier-note-field">${esc(note)}</textarea><div class="hero-actions"><button class="btn gold save-dossier-note">Save Local Note</button></div>`}$("#overlay").classList.add("show");$(".save-dossier-note").onclick=()=>set(key,$(".dossier-note-field").value)}
 $("#closeDossier").onclick=()=>$("#overlay").classList.remove("show");$("#overlay").onclick=e=>{if(e.target===$("#overlay"))$("#overlay").classList.remove("show")};document.addEventListener("keydown",e=>{if(e.key==="Escape")$("#overlay").classList.remove("show")});
 
 function snapshot(){const c=course(activeCourse);return {generatedAt:new Date().toISOString(),hall:"ARSHIF · Khaemenes Academy Philosophy Hall 101–603",activeCourse:{code:c.code,title:c.title,tier:c.tier},courses:HALL.courses.map(x=>({code:x.code,title:x.title,complete:!!courseProgress[x.code]})),competencies:HALL.competencies.map((s,i)=>({symbol:s.symbol,competency:s.title,status:skillProgress[`${c.code}:${i}`]||"not-observed"})),resourceModulesComplete:completed.length,resourceModulesTotal:HALL.modules.length,generalJournalPresent:!!generalNotes.trim(),note:"Local learner-controlled philosophy record. It is not official AP/IB/Cambridge, college, graduate, accreditation, or transcript credit."}}
@@ -235,9 +239,27 @@ renderCourses();renderFilters();renderThinkers();renderModules();renderSchools()
 </script>
 
 
+<script src="https://vervenveda.com/assets/vnv-header-autopopulate.js"></script>
 <script src="https://vervenveda.com/assets/vnv-333-ticker.js"></script>
 <script src="https://vervenveda.com/assets/vnv-ticker-autopopulate.js" data-vnv-ticker-autopopulate></script>
-<script>VNV_TICKER.autoPopulate({label:"Philosophy Hall Quick Links",max:14});</script>
+<script>VNV_TICKER.autoPopulate({before:".arshif-advanced-crumb",label:"Philosophy Hall Quick Links",links:[{"label":"Arshif Home","href":"https://vervenveda.com/Arshif.github.io/"},{"label":"All Halls","href":"https://vervenveda.com/Arshif.github.io/halls/"},{"label":"Reading Room","href":"https://vervenveda.com/Arshif.github.io/halls/Reading_room_index.html"},{"label":"Reading Catalogue","href":"https://vervenveda.com/Arshif.github.io/catalog/"},{"label":"Close-Reading Lab","href":"https://vervenveda.com/Arshif.github.io/tools/close-reading-annotation-lab/"},{"label":"Field Lab","href":"https://vervenveda.com/Arshif.github.io/tools/field-lab/"},{"label":"PROSE Editing Suite","href":"https://vervenveda.com/proresource_hub.github.io/#prose"}]});VNV333Ticker.mount();VNV_HEADER.mount({title:"Verve N Veda",subtitle:"",icon:"V",home:"https://vervenveda.com/",replaceLegacy:false,actions:[]});</script>
+<script src="https://vervenveda.com/assets/khaemenes-campus-phrases.js" defer></script>
+<script src="https://vervenveda.com/assets/khaemenes-interlingual-core.js" defer></script>
+<script src="https://vervenveda.com/Khaemenes_Linguistics.github.io/assets/khaemenes-translator-loader.js?v=1.1.1" defer></script>
+<script src="https://vervenveda.com/assets/vnv-language.js?v=20261203-universal-rc12" defer></script>
+<script id="arshif-advanced-tools">
+window.KhaemenesClassToolsConfigV1=Object.freeze({
+ id:"arshif-philosophy-hall",toggleLabel:"Tools",ariaLabel:"Philosophy Hall study tools",
+ tools:[{"type":"action","label":"Atlas","sub":"Atlas","action":"atlas"},{"type":"action","label":"Courses","sub":"Courses","action":"ladder"},{"type":"action","label":"Modules","sub":"Modules","action":"modules"},{"type":"action","label":"Lab","sub":"Lab","action":"lab"},{"type":"action","label":"Research","sub":"Research","action":"research"},{"type":"action","label":"Journal","sub":"Journal","action":"journal"}],
+ actions:Object.fromEntries(["atlas","ladder","modules","lab","research","journal"].map(target=>[target,({setOpen})=>{
+  setOpen(false);
+  const tab=document.querySelector('#tabs [data-view="'+target+'"]');
+  if(tab){tab.click();tab.focus({preventScroll:true});document.getElementById('view-'+target)?.scrollIntoView({block:"start"});}
+ }]))
+});
+</script>
+<script src="https://vervenveda.com/assets/vnv-class-tools-toolbar.js?v=1.6.3"></script>
 <script src="https://vervenveda.com/assets/vnv-ecosystem-toolbar.js"></script>
+<script src="https://vervenveda.com/assets/vnv-core-toolbar-pilot.js"></script>
 </body>
 </html>
