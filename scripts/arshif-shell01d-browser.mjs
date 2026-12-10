@@ -29,17 +29,22 @@ window.addEventListener('load',async()=>{
  h.querySelector('.vnv-header-menu-button').click();const overlay=id('vnvEnrichedMenuOverlay');checks.menu=overlay.dataset.open==='true'&&Number(getComputedStyle(overlay).zIndex)>Number(getComputedStyle(a).zIndex);overlay.querySelector('.vnv-menu-close').click();
  const hero=[...document.querySelectorAll(world?'.hero .hero-actions>.btn':'.aph-hero-actions>.aph-btn')].map(rect);checks.symmetry=hero.every(x=>eq(x.width,hero[0].width)&&eq(x.height,hero[0].height));
  const initial=document.querySelectorAll(world?'#pathGrid .path-card':'#aphCourseGrid .aph-course-card');checks.curriculum=initial.length===(world?6:18);
- const reading=getComputedStyle(initial[0].querySelector('p'));checks.reading=reading.fontSize==='18px'&&reading.textAlign==='left';
+ const reading=getComputedStyle(initial[0].querySelector(world?'p':'li'));checks.reading=reading.fontSize==='18px'&&reading.textAlign==='left';
  const tab=world?'[data-tab="library"]':'[data-view="archive"]';document.querySelector(tab).click();
  checks.tab=document.querySelector(world?'#library':'#view-archive').classList.contains('active');
- const grid=id(world?'workGrid':'aphCards'),card=world?'.work-card':'.aph-card',count=()=>grid.querySelectorAll(card).length;
+ const grid=id(world?'workGrid':'aphCards'),card=world?'.work-card':'.aph-card',count=()=>[...grid.querySelectorAll(card)].filter(e=>!e.hidden&&getComputedStyle(e).display!=='none').length;
  const before=count();metrics.cards=before;checks.archive=world?before===80:before>0;
- const search=id(world?'search':'aphSearch');search.value='zzzz-no-match-fixture';search.dispatchEvent(new Event('input',{bubbles:true}));checks.search=count()===0;
- search.value='';search.dispatchEvent(new Event('input',{bubbles:true}));checks.restore=count()===before;
+ const search=id(world?'search':'aphSearch');search.value='zzzz-no-match-fixture';search.dispatchEvent(new Event('input',{bubbles:true}));checks.search=count()===0&&(!world||id('visibleCount').textContent==='0');
+ search.value='';search.dispatchEvent(new Event('input',{bubbles:true}));checks.restore=count()===before&&(!world||Number(id('visibleCount').textContent)===before);
  grid.querySelector('[data-open]').click();
  const d=id('dossier');checks.dossier=world?d.classList.contains('open'):id('dossierBackdrop').classList.contains('show');
  checks.dossierLayer=Number(getComputedStyle(world?d:id('dossierBackdrop')).zIndex)>Number(getComputedStyle(a).zIndex);
  checks.private=d.closest('[data-i18n-no-online]')!==null&&search.closest('[data-i18n-no-online]')!==null;
+ const note=id(world?'notes':'noteArea'),sample='isolated synthetic note fixture';note.value=sample;
+ if(world){note.dispatchEvent(new Event('input',{bubbles:true}));await new Promise(r=>setTimeout(r,300))}else id('saveNote').click();
+ id('closeDossier').click();grid.querySelector('[data-open]').click();
+ checks.notePersistence=id(world?'notes':'noteArea').value===sample;
+ if(world){note.value='';id('clearNotes').click()}else{id('noteArea').value='';id('saveNote').click()}
  id('closeDossier').click();
  document.querySelector(world?'[data-tab="curriculum"]':'[data-view="course"]').click();
  checks.modules=document.querySelectorAll(world?'#moduleGrid .module':'#aphModules .aph-module').length===(world?33:40);

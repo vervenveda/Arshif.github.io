@@ -70,3 +70,9 @@ body[data-arshif-advanced-shell] :is(.chamber,.aph-view){scroll-margin-top:calc(
  body[data-arshif-advanced-shell="world"] :is(.path-grid,.module-grid,.skill-grid,.source-grid,.work-grid)>article,body[data-arshif-advanced-shell="world"] :is(.path-grid,.module-grid,.skill-grid,.source-grid,.work-grid)>article:last-child:nth-child(odd),body[data-arshif-advanced-shell="poetry"] #arshif-poetry-hall :is(.aph-card-grid,.aph-course-grid,.aph-skill-grid)>article,body[data-arshif-advanced-shell="poetry"] #arshif-poetry-hall :is(.aph-card-grid,.aph-course-grid,.aph-skill-grid)>article:last-child:nth-child(odd){grid-column:auto}
  body[data-arshif-advanced-shell="world"] .tabs .tab,body[data-arshif-advanced-shell="poetry"] #arshif-poetry-hall .aph-tab{flex-basis:calc(50% - 7px)}
 }
+
+/* World Classics retains filtered cards in DOM with inline display:none. Balance visible results only. */
+@media(min-width:621px){
+ body[data-arshif-advanced-shell="world"] .work-grid>article:last-child:nth-child(odd){grid-column:span 2}
+ body[data-arshif-advanced-shell="world"] .work-grid>article:nth-last-child(1 of :not([style*="display: none"])):nth-child(odd of :not([style*="display: none"])){grid-column:2/span 2}
+}
