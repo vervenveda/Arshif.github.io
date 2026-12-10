@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="ARSHIF Halls — a growing collection of Khaemenes Academy learning halls for literature, literacy, philosophy, theatre, history, travel, oral traditions, poetry, and human memory.">
-<meta name="theme-color" content="#080c0f">
-<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#F4F0E7">
+<meta name="color-scheme" content="light">
 <meta name="referrer" content="no-referrer">
-<title>ARSHIF Halls · Khaemenes Academy</title>
+<title>ARSHIF Halls · Verve N Veda</title>
 
 <style>
 :root{
@@ -424,9 +424,11 @@ a:hover{text-decoration:none}
 }
 </style>
   <script src="/Arshif.github.io/assets/arshif-global-standard-v1.js" defer data-arshif-global-standard="16-33-66-chrome-semantics"></script>
+<link rel="stylesheet" href="https://vervenveda.com/assets/vnv-core-toolbar-pilot.css">
+<link rel="stylesheet" href="../assets/arshif-halls-shell-v1.css">
 </head>
 
-<body>
+<body data-arshif-halls-shell="directory" data-vnv-core-toolbar-pilot="v1">
 <a class="skip" href="#hallDirectory">Skip to Hall directory</a>
 <div class="page-grid" aria-hidden="true"></div>
 <div class="page-noise" aria-hidden="true"></div>
@@ -447,13 +449,15 @@ a:hover{text-decoration:none}
   </div>
 </div>
 
+<nav class="arshif-halls-crumb" aria-label="Breadcrumb"><a href="https://vervenveda.com/">Verve N Veda</a> / <a href="../">ARSHIF</a> / The Halls</nav>
 <main>
   <section class="hero">
     <div class="shell">
       <div class="hero-inner reveal">
         <div class="sigil" aria-hidden="true">A</div>
-        <p class="eyebrow">Khaemenes Academy · ARSHIF</p>
+        <p class="eyebrow">Verve N Veda</p>
         <h1>The Halls</h1>
+        <p class="arshif-halls-descriptor">The Living Archive of Human Knowledge</p>
         <p class="hero-copy">
           A growing constellation of deep-learning rooms where literature, memory, philosophy,
           history, performance, faith, geography, language, and human knowledge can be studied
@@ -481,7 +485,7 @@ a:hover{text-decoration:none}
         </p>
       </div>
 
-      <div class="controls reveal">
+      <div class="controls reveal" data-i18n-ignore data-i18n-no-online>
         <input
           class="search"
           id="search"
@@ -495,7 +499,7 @@ a:hover{text-decoration:none}
         <div class="result-line" id="resultLine">9 halls visible</div>
       </div>
 
-      <div class="hall-grid" id="hallGrid" aria-live="polite"></div>
+      <div class="hall-grid" id="hallGrid" aria-live="polite" data-i18n-ignore data-i18n-no-online></div>
     </div>
   </section>
 
@@ -741,8 +745,34 @@ a:hover{text-decoration:none}
 })();
 </script>
 
+<script src="https://vervenveda.com/assets/vnv-header-autopopulate.js"></script>
+<script src="https://vervenveda.com/assets/vnv-333-ticker.js"></script>
 <script src="https://vervenveda.com/assets/vnv-ticker-autopopulate.js" data-vnv-ticker-autopopulate></script>
-<script>VNV_TICKER.autoPopulate({label:"ARSHIF Halls Quick Links",max:12});</script>
+<script>VNV_TICKER.autoPopulate({before:".arshif-halls-crumb",label:"ARSHIF Halls Quick Links",max:12});VNV333Ticker.mount();VNV_HEADER.mount({title:"Verve N Veda",subtitle:"",icon:"V",home:"https://vervenveda.com/",actions:[]});</script>
+<script src="https://vervenveda.com/assets/khaemenes-campus-phrases.js" defer></script>
+<script src="https://vervenveda.com/assets/khaemenes-interlingual-core.js" defer></script>
+<script src="https://vervenveda.com/Khaemenes_Linguistics.github.io/assets/khaemenes-translator-loader.js?v=1.1.1" defer></script>
+<script src="https://vervenveda.com/assets/vnv-language.js?v=20261203-universal-rc12" defer></script>
+<script id="arshif-halls-tools">
+window.KhaemenesClassToolsConfigV1=Object.freeze({
+ id:"arshif-halls-directory",toggleLabel:"Tools",ariaLabel:"Hall directory tools",
+ tools:[
+ {type:"action",label:"Search",sub:"Find a Hall",action:"search"},
+ {type:"link",label:"All Halls",sub:"Directory",href:"#hallDirectory"},
+ {type:"action",label:"Random",sub:"Open a random Hall",action:"random"},
+ {type:"link",label:"Reading Lab",sub:"Close reading and annotation",href:"../tools/close-reading-annotation-lab/"},
+ {type:"link",label:"Archive",sub:"Arshif homepage",href:"../"},
+ {type:"action",label:"Translate",sub:"Page language",action:"translate"}
+ ],
+ actions:{
+  search({setOpen}){setOpen(false);document.getElementById("search").scrollIntoView({block:"center"});document.getElementById("search").focus()},
+  random({setOpen}){setOpen(false);document.getElementById("randomHall").click()},
+  translate({setOpen}){setOpen(false);document.getElementById("vnv-language-select")?.focus()}
+ }
+});
+</script>
+<script src="https://vervenveda.com/assets/vnv-class-tools-toolbar.js?v=1.6.3"></script>
 <script src="https://vervenveda.com/assets/vnv-ecosystem-toolbar.js"></script>
+<script src="https://vervenveda.com/assets/vnv-core-toolbar-pilot.js"></script>
 </body>
 </html>

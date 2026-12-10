@@ -1,0 +1,66 @@
+/* AR-SHELL01C — explicit public Hall-directory and offline Reading Room profiles.
+   No page regulator, shared runtime mutation, or change to offline CSP. */
+body[data-arshif-halls-shell]{
+ --hall-parchment:#F4F0E7;--hall-cream:#FFFEFA;--hall-charcoal:#243038;
+ --night:var(--hall-parchment);--paper:var(--hall-charcoal);--soft:var(--hall-charcoal);
+ --muted:var(--hall-charcoal);--line:#c9c3b4;--line2:#c9c3b4;
+ --serif:Cinzel,Georgia,serif;--sans:"Brandon Grotesque",Nunito,Arial,sans-serif;
+ --radius:7px;--r:7px;
+ background:var(--hall-parchment)!important;color:var(--hall-charcoal)!important;
+ font:400 18px/1.7 var(--sans);
+}
+html:has(body[data-arshif-halls-shell]){background:#F4F0E7}
+body[data-arshif-halls-shell="directory"] > :is(.page-grid,.page-noise,.site-header[data-arshif-former-header]){display:none!important}
+body[data-arshif-halls-shell="directory"] > #vnvTickerAutoPopulate{top:var(--vnv-333-ticker-height,33px)!important}
+body[data-arshif-halls-shell="directory"] > #vnvHeaderAutoPopulate{top:var(--vnv-header-top,66px)!important;background:var(--hall-cream)!important}
+body[data-arshif-halls-shell="directory"] > :is(#vnv333NetworkTicker,#vnvTickerAutoPopulate,#vnvHeaderAutoPopulate){margin:0!important;border-radius:0!important}
+body[data-arshif-halls-shell="directory"] .arshif-halls-crumb{padding:4px 12px;text-align:center;font:400 16px/1.5 var(--sans)}
+body[data-arshif-halls-shell] .hero{background:var(--hall-charcoal);color:var(--hall-cream);min-height:0;padding:33px 16px;border-radius:7px}
+body[data-arshif-halls-shell] .hero .sigil{display:none}
+body[data-arshif-halls-shell] .hero .eyebrow{font:400 33px/1.15 var(--serif);color:var(--hall-cream);text-transform:none;letter-spacing:normal}
+body[data-arshif-halls-shell] .hero h1{font:400 66px/1.1 var(--serif);color:var(--hall-cream);overflow-wrap:anywhere}
+body[data-arshif-halls-shell] .hero .arshif-halls-descriptor{font:400 24px/1.35 var(--sans);text-align:center;color:var(--hall-cream)}
+body[data-arshif-halls-shell] .hero :is(.hero-copy,p:not(.eyebrow):not(.arshif-halls-descriptor),.hero-stat,.boundary){font:400 18px/1.7 var(--sans);color:var(--hall-cream);max-width:70ch;text-align:left;margin-inline:auto}
+body[data-arshif-halls-shell] .hero .hero-stat{text-align:center;font-size:16px;text-transform:none;letter-spacing:normal}
+body[data-arshif-halls-shell] .hero .hero-stat strong{font-size:inherit;color:inherit}
+body[data-arshif-halls-shell] .hero-actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));max-width:850px;margin-inline:auto;grid-auto-rows:1fr}
+body[data-arshif-halls-shell] main :is(.btn,.filter,.open,.context-links a){
+ border:1px solid var(--hall-charcoal);border-radius:7px;min-height:48px;
+ background:var(--hall-charcoal);color:var(--hall-cream);font:400 16px/1.4 var(--sans);letter-spacing:normal;text-transform:none;text-align:center;white-space:normal;overflow-wrap:anywhere;
+}
+body[data-arshif-halls-shell] .hero .btn{background:var(--hall-cream);color:var(--hall-charcoal);border-color:var(--hall-cream)}
+body[data-arshif-halls-shell] main :is(.btn,.filter,.open):hover{background:var(--hall-parchment);color:var(--hall-charcoal)}
+body[data-arshif-halls-shell] main .filter{background:var(--hall-cream);color:var(--hall-charcoal);flex:1 1 140px}
+body[data-arshif-halls-shell] main .filter.active{background:var(--hall-charcoal);color:var(--hall-cream)}
+body[data-arshif-halls-shell] main :is(.controls,.hall,.book,.growth-card,.context,.registry-example,aside[aria-label="Khaemenes Academy literary collection"]){
+ background:var(--hall-cream)!important;color:var(--hall-charcoal)!important;border:1px solid #c9c3b4!important;border-radius:7px;box-shadow:none;
+}
+body[data-arshif-halls-shell] main :is(.heading h2,.growth-card h2,.context h2,.hall h3,.book h2){color:var(--hall-charcoal);font-family:var(--serif);font-weight:400;text-align:center}
+body[data-arshif-halls-shell] main :is(.heading p,.hall p,.growth-card p,.book .meta,.book .note,.context p){color:var(--hall-charcoal);font:400 18px/1.7 var(--sans);max-width:70ch;text-align:left;margin-inline:auto;overflow-wrap:anywhere}
+body[data-arshif-halls-shell] main :is(.heading .kicker,.growth-card .kicker,.hall-category,.hall-range,.tag,.result-line,.registry-example){color:var(--hall-charcoal);font-size:16px;font-weight:400;letter-spacing:normal;text-transform:none}
+body[data-arshif-halls-shell] main .heading .kicker,body[data-arshif-halls-shell] main .growth-card .kicker{text-align:center}
+body[data-arshif-halls-shell] main .hall-symbol{color:var(--hall-charcoal);border-color:#c9c3b4;background:var(--hall-parchment)}
+body[data-arshif-halls-shell] main .tag{border-color:#c9c3b4;border-radius:7px}
+body[data-arshif-halls-shell] main .search{background:var(--hall-cream);color:var(--hall-charcoal);border:1px solid var(--hall-charcoal);border-radius:7px;font:400 16px/1.5 var(--sans)}
+body[data-arshif-halls-shell] main .search::placeholder{color:#555b60}
+body[data-arshif-halls-shell] main :is(.hall-grid,#bookGrid){grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;grid-auto-rows:1fr;align-items:stretch}
+body[data-arshif-halls-shell] main :is(.hall,.book){grid-column:span 2;min-width:0;min-height:0;height:100%;padding:24px}
+body[data-arshif-halls-shell] main :is(.hall,.book):nth-last-child(1 of :not([hidden])):nth-child(odd of :not([hidden])){grid-column:2/span 2}
+body[data-arshif-halls-shell] main :is(.hall,.book)[hidden]{display:none!important}
+body[data-arshif-halls-shell] main :is(.hall-actions,.actions){margin-top:auto;width:100%}
+body[data-arshif-halls-shell] main :is(.hall-actions,.actions) .open{width:100%}
+body[data-arshif-halls-shell] main .book .ribbon{position:static;min-height:0;border-radius:7px;background:var(--hall-parchment);color:var(--hall-charcoal);font:400 16px/1.5 var(--sans);text-transform:none;letter-spacing:normal}
+body[data-arshif-halls-shell] .reveal{opacity:1;transform:none}
+body[data-arshif-halls-shell] > footer{background:var(--hall-charcoal);color:var(--hall-cream);font:400 14px/1.7 var(--sans);text-align:center;padding:24px 16px 110px}
+body[data-arshif-halls-shell] > footer :is(strong,span){color:inherit;font:400 14px/1.7 var(--sans);text-transform:none;letter-spacing:normal}
+body[data-arshif-halls-shell="reading-room"] > .site-header{background:var(--hall-cream);color:var(--hall-charcoal)}
+body[data-arshif-halls-shell="reading-room"] > .site-header :is(.brand-mark,.header-link,.brand-copy strong,.brand-copy span){color:var(--hall-charcoal);font-size:16px;font-weight:400;border-radius:7px}
+body[data-arshif-halls-shell="reading-room"] main aside[aria-label="Khaemenes Academy literary collection"] a{color:var(--hall-charcoal)!important}
+@media(max-width:620px){
+ body[data-arshif-halls-shell] .hero h1{font-size:clamp(36px,10vw,66px)}
+ body[data-arshif-halls-shell] .hero .eyebrow{font-size:clamp(24px,7vw,33px)}
+ body[data-arshif-halls-shell] .hero-actions{grid-template-columns:1fr;max-width:320px}
+ body[data-arshif-halls-shell] main :is(.hall-grid,#bookGrid){grid-template-columns:minmax(0,1fr);grid-auto-rows:auto}
+ body[data-arshif-halls-shell] main :is(.hall,.book),body[data-arshif-halls-shell] main :is(.hall,.book):nth-last-child(1 of :not([hidden])):nth-child(odd of :not([hidden])){grid-column:auto}
+}
+@media print{body[data-arshif-halls-shell] :is(.hero,footer){background:white;color:black}}
