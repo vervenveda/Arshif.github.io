@@ -1,0 +1,86 @@
+/* AR-SHELL01H — Culinary, opt-in local scholarly themes. */
+body[data-arshif-advanced-shell="culinary"]>.hero{padding:33px 0;border-radius:7px}
+body[data-arshif-advanced-shell="culinary"]>.hero .eyebrow{font:400 33px/1.15 var(--hall-title);letter-spacing:normal;text-transform:none}
+body[data-arshif-advanced-shell="culinary"]>.hero h1{font:400 66px/1.1 var(--hall-title);letter-spacing:normal;overflow-wrap:anywhere}
+body[data-arshif-advanced-shell="culinary"]>.hero .hero-copy{font:400 18px/1.7 var(--hall-reading);max-width:70ch;text-align:left;color:var(--hall-cream)}
+body[data-arshif-advanced-shell="culinary"]>.hero :is(.hero-actions,.actions){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-width:800px;margin-inline:auto;grid-auto-rows:1fr}
+body[data-arshif-advanced-shell="culinary"]>.hero :is(.hero-actions,.actions) .btn{background:var(--hall-cream);color:var(--hall-charcoal);border:1px solid var(--hall-cream);border-radius:7px;min-height:48px;font:400 16px/1.4 var(--hall-reading);letter-spacing:normal;text-transform:none;text-align:center}
+body[data-arshif-advanced-shell="culinary"]>.tabs{position:relative;top:auto;display:flex;flex-wrap:wrap;justify-content:center;gap:7px}
+body[data-arshif-advanced-shell="culinary"]>.tabs .tab{flex:0 1 210px;min-height:48px;border-radius:7px;font:400 16px/1.4 var(--hall-reading);white-space:normal;text-align:center}
+body[data-arshif-advanced-shell="culinary"] :is(main#culMain,.dossier) :is(p,li){font-size:18px!important;line-height:1.7!important;font-weight:400!important;text-align:left!important;overflow-wrap:anywhere}
+body[data-arshif-advanced-shell="culinary"] :is(main#culMain,.dossier) :is(h2,h3){font-family:var(--hall-title);font-weight:400;text-align:center;overflow-wrap:anywhere}
+body[data-arshif-advanced-shell="culinary"] :is(.stat span,.notice,.course-code,.badge,.protocol-pill span,.code,.course-foot,.mini span,.meta,.ribbon,.questions,.practice,.module label,.summary,.output,.choice,.term span,.links a,.source a,.resource a){font-size:16px;line-height:1.5;font-weight:400;overflow-wrap:anywhere}
+body[data-arshif-advanced-shell="culinary"] .code{color:#E3CCA0}
+body[data-arshif-advanced-shell="culinary"] :is(main#culMain,.dossier) :is(button,select,input:not([type=checkbox]):not([type=radio]),textarea,.btn){font:400 16px/1.4 var(--hall-reading);border-radius:7px;max-width:100%;min-width:0;letter-spacing:normal;text-transform:none}
+body[data-arshif-advanced-shell="culinary"] :is(main#culMain,.dossier) :is(button,.btn){min-height:44px;white-space:normal;overflow-wrap:anywhere}
+body[data-arshif-advanced-shell="culinary"] :is(.stats,.course,.card,.module,.school,.skill,.tool,.source,.resource,.detail,.mini,.search-panel,.summary,.notice,.prose,.quiz-card,.quiz-q,.row,.term,.portfolio article,.dossier){border-radius:7px}
+body[data-arshif-advanced-shell="culinary"] :is(.course-grid,.atlas-grid,.matrix-grid,.module-grid,.school-grid,.skill-grid,.tool-grid,.source-grid,.resource-grid){grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:1fr;align-items:stretch}
+body[data-arshif-advanced-shell="culinary"] :is(.course-grid,.atlas-grid,.matrix-grid,.module-grid,.school-grid,.skill-grid,.tool-grid,.source-grid,.resource-grid)>article{grid-column:span 2;min-width:0}
+body[data-arshif-advanced-shell="culinary"] :is(.course-grid,.atlas-grid,.matrix-grid,.module-grid,.school-grid,.skill-grid,.tool-grid,.source-grid,.resource-grid)>article:last-child:nth-child(odd){grid-column:2/span 2}
+body[data-arshif-advanced-shell="culinary"] :is(.course-actions,.cardactions,.card footer)>:is(button,a){flex:1 1 0;min-width:0;text-align:center;justify-content:center;align-content:center}
+body[data-arshif-advanced-shell="culinary"] .course-actions .primary{background:var(--hall-cream);color:var(--hall-charcoal)}
+body[data-arshif-advanced-shell="culinary"] .overlay.show{z-index:2147482999!important}
+body[data-arshif-advanced-shell="culinary"] .dossier{min-width:0}
+body[data-arshif-advanced-shell="culinary"] .dossier>div[data-arshif-former-header]{position:sticky;top:0;display:flex;align-items:center;justify-content:space-between;gap:11px;padding:17px;background:#101520;border-bottom:1px solid var(--line);z-index:1}
+body[data-arshif-advanced-shell="culinary"] .dossier>div[data-arshif-former-header]>div{min-width:0;flex:1}
+body[data-arshif-advanced-shell="culinary"] .view{scroll-margin-top:calc(var(--vnv-header-top,66px) + 50px)}
+@media(max-width:620px){
+body[data-arshif-advanced-shell="culinary"]>.hero h1{font-size:clamp(32px,9vw,66px)}
+body[data-arshif-advanced-shell="culinary"]>.hero .eyebrow{font-size:clamp(24px,7vw,33px)}
+body[data-arshif-advanced-shell="culinary"]>.hero :is(.hero-actions,.actions){grid-template-columns:1fr;max-width:320px}
+body[data-arshif-advanced-shell="culinary"] :is(.course-grid,.atlas-grid,.matrix-grid,.module-grid,.school-grid,.skill-grid,.tool-grid,.source-grid,.resource-grid){grid-template-columns:minmax(0,1fr);grid-auto-rows:auto}
+body[data-arshif-advanced-shell="culinary"] :is(.course-grid,.atlas-grid,.matrix-grid,.module-grid,.school-grid,.skill-grid,.tool-grid,.source-grid,.resource-grid)>article{grid-column:auto}
+body[data-arshif-advanced-shell="culinary"] :is(.course-grid,.atlas-grid,.matrix-grid,.module-grid,.school-grid,.skill-grid,.tool-grid,.source-grid,.resource-grid)>article:last-child:nth-child(odd){grid-column:auto}
+body[data-arshif-advanced-shell="culinary"]>.tabs .tab{flex-basis:calc(50% - 7px)}
+}
+
+
+body[data-arshif-advanced-shell="culinary"]>.topbar[hidden]{display:none!important}
+body[data-arshif-advanced-shell="culinary"] .hero .sigil{display:none}
+body[data-arshif-advanced-shell="culinary"] .hero .covenant{font:400 18px/1.7 var(--hall-reading);color:var(--hall-cream);text-align:left;border-radius:7px}
+body[data-arshif-advanced-shell="culinary"] .dossier-backdrop.open{z-index:2147482998!important}
+body[data-arshif-advanced-shell="culinary"] .dossier.open{z-index:2147482999!important}
+body[data-arshif-advanced-shell="culinary"] :is(.cardactions,.quiz-options) button{min-height:44px;font-size:16px}
+body[data-arshif-advanced-shell="culinary"] :is(.panel,.course,.card,.module,.skill,.lab,.matrix,.dossier){min-width:0}
+body[data-arshif-advanced-shell="culinary"] .skip:focus{z-index:2147483001}
+body[data-arshif-advanced-shell="culinary"] .panel{scroll-margin-top:calc(var(--vnv-header-top,66px) + 50px)}
+body[data-arshif-advanced-shell="culinary"] :is(.badge,.tag,.quiz-meta,.resultline,.meta,.resource-list,.mini-btn){font-size:16px;overflow-wrap:anywhere}
+body[data-arshif-advanced-shell="culinary"] .quiz-controls{flex-wrap:wrap}
+body[data-arshif-advanced-shell="culinary"] .quiz-controls select{max-width:100%;min-width:0}
+/* Reading & Literacy is a mixed-age public resource, not a dedicated PreK page.
+   Retain its dark reading-room framing and local engine; no competing ribbon. */
+body[data-arshif-advanced-shell="literacy"] #ccPortal{margin:0 auto 36px;border-radius:7px;--cc-parch:#FFFEFA;--cc-parch2:#F4F0E7;--cc-darkInk:#243038;font:400 18px/1.7 var(--hall-reading)}
+body[data-arshif-advanced-shell="literacy"] .literacy-ribbon[hidden]{display:none!important}
+body[data-arshif-advanced-shell="literacy"] .cc-brandline{font:400 33px/1.15 var(--hall-title);color:var(--cc-gold);letter-spacing:normal;text-transform:none}
+body[data-arshif-advanced-shell="literacy"] .cc-kicker{font:400 66px/1.1 var(--hall-title);letter-spacing:normal;text-transform:none;overflow-wrap:anywhere}
+body[data-arshif-advanced-shell="literacy"] .cc-title{font:400 24px/1.35 var(--hall-reading);letter-spacing:normal;text-transform:none}
+body[data-arshif-advanced-shell="literacy"] .cc-top .cc-sub{font:400 18px/1.7 var(--hall-reading);text-align:left;max-width:70ch}
+body[data-arshif-advanced-shell="literacy"] :is(.cc-alert,.cc-standard-note){font:400 18px/1.7 var(--hall-reading);text-align:left;border-radius:7px}
+body[data-arshif-advanced-shell="literacy"] .cc-tabs{position:relative;top:auto;justify-content:center}
+body[data-arshif-advanced-shell="literacy"] .cc-tab{flex:0 1 210px;min-height:48px;border-radius:7px;font:400 16px/1.4 var(--hall-reading);white-space:normal}
+body[data-arshif-advanced-shell="literacy"] #ccPortal :is(.cc-main,.cc-dossier) :is(p,li){font-size:18px!important;line-height:1.7!important;font-weight:400!important;text-align:left!important;overflow-wrap:anywhere}
+body[data-arshif-advanced-shell="literacy"] #ccPortal :is(h2,h3,h4){font-family:var(--hall-title);font-weight:400;overflow-wrap:anywhere}
+body[data-arshif-advanced-shell="literacy"] #ccPortal :is(.cc-badge,.cc-meta,.cc-mini,.cc-ribbon,.band,.cc-strand-number,.cc-check,.cc-output){font-size:16px;line-height:1.5;overflow-wrap:anywhere}
+body[data-arshif-advanced-shell="literacy"] #ccPortal :is(button,input:not([type=checkbox]):not([type=radio]),select,textarea){font:400 16px/1.4 var(--hall-reading);border-radius:7px;min-width:0;max-width:100%}
+body[data-arshif-advanced-shell="literacy"] #ccPortal button{min-height:44px;white-space:normal;overflow-wrap:anywhere}
+body[data-arshif-advanced-shell="literacy"] #ccPortal :is(.cc-card,.cc-panel,.cc-pathway-card,.cc-pathway-detail,.cc-strand,.cc-level-system,.cc-dossier){border-radius:7px;min-width:0}
+body[data-arshif-advanced-shell="literacy"] #ccPortal .cc-card{background:var(--hall-cream);color:var(--hall-charcoal);display:flex;flex-direction:column;height:100%;min-height:0}
+body[data-arshif-advanced-shell="literacy"] #ccPortal .cc-card .cc-desc{color:var(--hall-charcoal)}
+body[data-arshif-advanced-shell="literacy"] #ccPortal .cc-card-actions{position:static;margin-top:auto;padding-top:14px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+body[data-arshif-advanced-shell="literacy"] #ccPortal .cc-card-actions button{width:100%}
+body[data-arshif-advanced-shell="literacy"] #ccPortal :is(.cc-grid,.cc-module-grid,.cc-tool-grid,.cc-source-grid,.cc-pathway-grid,.cc-strand-grid,.cc-level-system-grid){grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:1fr;align-items:stretch}
+body[data-arshif-advanced-shell="literacy"] #ccPortal :is(.cc-grid,.cc-module-grid,.cc-tool-grid,.cc-source-grid,.cc-pathway-grid,.cc-strand-grid,.cc-level-system-grid)>article{grid-column:span 2;min-width:0}
+body[data-arshif-advanced-shell="literacy"] #ccPortal :is(.cc-grid,.cc-module-grid,.cc-tool-grid,.cc-source-grid,.cc-pathway-grid,.cc-strand-grid,.cc-level-system-grid)>article:last-child:nth-child(odd){grid-column:2/span 2}
+body[data-arshif-advanced-shell="literacy"] #ccPortal .cc-modal.open{z-index:2147482999!important}
+body[data-arshif-advanced-shell="literacy"] #ccPortal .cc-dossier{top:calc(var(--vnv-header-top,66px) + 48px);max-height:calc(100vh - var(--vnv-header-top,66px) - 60px)}
+body[data-arshif-advanced-shell="literacy"] #ccPortal .cc-dossier-body{max-height:calc(100vh - var(--vnv-header-top,66px) - 125px)}
+body[data-arshif-advanced-shell="literacy"] .cc-footer{background:var(--hall-charcoal);color:var(--hall-cream);font:400 14px/1.7 var(--hall-reading);text-align:center;padding:24px 16px 110px}
+body[data-arshif-advanced-shell="literacy"] .cc-chamber{scroll-margin-top:calc(var(--vnv-header-top,66px) + 50px)}
+@media(max-width:620px){
+ body[data-arshif-advanced-shell="literacy"] .cc-kicker{font-size:clamp(32px,9vw,66px)}
+ body[data-arshif-advanced-shell="literacy"] .cc-brandline{font-size:clamp(24px,7vw,33px)}
+ body[data-arshif-advanced-shell="literacy"] .cc-tab{flex-basis:calc(50% - 7px)}
+ body[data-arshif-advanced-shell="literacy"] #ccPortal :is(.cc-grid,.cc-module-grid,.cc-tool-grid,.cc-source-grid,.cc-pathway-grid,.cc-strand-grid,.cc-level-system-grid){grid-template-columns:minmax(0,1fr);grid-auto-rows:auto}
+ body[data-arshif-advanced-shell="literacy"] #ccPortal :is(.cc-grid,.cc-module-grid,.cc-tool-grid,.cc-source-grid,.cc-pathway-grid,.cc-strand-grid,.cc-level-system-grid)>article,body[data-arshif-advanced-shell="literacy"] #ccPortal :is(.cc-grid,.cc-module-grid,.cc-tool-grid,.cc-source-grid,.cc-pathway-grid,.cc-strand-grid,.cc-level-system-grid)>article:last-child:nth-child(odd){grid-column:auto}
+}
+@media print{body:is([data-arshif-advanced-shell="literacy"],[data-arshif-advanced-shell="culinary"])>:is(#vnv333NetworkTicker,#vnvTickerAutoPopulate,#vnvHeaderAutoPopulate,.arshif-advanced-crumb,#vnvClassToolsToolbar,#vnvEcosystemUtilityDock,#vnvEcosystemDockToggle){display:none!important}}
