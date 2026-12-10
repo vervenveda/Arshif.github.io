@@ -1,0 +1,30 @@
+name: ARSHIF Shell 01A
+on:
+  pull_request:
+    paths:
+      - 'index.html'
+      - 'assets/arshif-core.*'
+      - 'assets/arshif-landing-shell-v1.css'
+      - 'tests/arshif-shell01a.test.mjs'
+      - '.github/workflows/arshif-shell01a.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'index.html'
+      - 'assets/arshif-core.*'
+      - 'assets/arshif-landing-shell-v1.css'
+      - 'tests/arshif-shell01a.test.mjs'
+      - '.github/workflows/arshif-shell01a.yml'
+permissions:
+  contents: read
+jobs:
+  source-contract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test tests/arshif-shell01a.test.mjs
