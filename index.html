@@ -3829,10 +3829,11 @@ main#main-content .hero-title-accent{display:block;margin:12px auto 0;font-weigh
 @media(max-width:620px){#ad-directory .ad-grid{grid-template-columns:1fr}}
 </style>
 <link rel="stylesheet" href="https://vervenveda.com/assets/vnv-core-toolbar-pilot.css">
+<link rel="stylesheet" href="./assets/arshif-landing-shell-v1.css">
 <style id="vnv-core02-arshif-index">#siteMenu.is-open{z-index:2147483000!important;transition:opacity 180ms ease,visibility 180ms ease}</style>
 </head>
 
-<body data-vnv-outer-landing="true" data-arshif-core data-vnv-core-toolbar-pilot="v1">
+<body data-vnv-outer-landing="true" data-arshif-core data-arshif-landing-shell="v1" data-vnv-core-toolbar-pilot="v1">
 <nav class="ac-crumb" aria-label="Breadcrumb"><a href="https://vervenveda.com/">Verve N Veda</a> / Arshif Archives</nav>
 
   <a class="skip-link" href="#main-content">Skip to the archive</a>
@@ -3864,7 +3865,7 @@ main#main-content .hero-title-accent{display:block;margin:12px auto 0;font-weigh
   <main id="main-content">
     <section class="hero arshif-canonical-hero" aria-labelledby="heroTitle">
       <div class="hero-inner">
-        <p class="arshif-academy-label">Khaemenes Academy</p>
+        <p class="arshif-academy-label">Verve N Veda</p>
         <h1 id="heroTitle">ARSHIF</h1>
         <p class="hero-title-accent" data-i18n-public data-i18n-domain="research">The Living Archive of Human Knowledge</p>
         <p class="hero-description" data-i18n-public data-i18n-domain="research">A public research archive for history, science, medicine, art, culture, law, philosophy, memory, and connected human knowledge.</p>
@@ -6715,15 +6716,15 @@ document.addEventListener("click", event => {
 <script defer src="https://vervenveda.com/assets/vnv-external-landing.js"></script>
 
 <style id="arshif-canonical-dual-ticker-stack">
-:root{--ticker-height:33px;--vnv-autopopulate-ticker-height:33px}
-body > #vnvTickerAutoPopulate{top:var(--ticker-height,33px)!important}
-body > #vnvHeaderAutoPopulate{top:calc(var(--ticker-height,33px) + var(--vnv-autopopulate-ticker-height,33px))!important}
+/* Canonical engines own offsets. The 333 ticker exposes its own height, not the combined stack height. */
+body[data-arshif-landing-shell] > #vnvTickerAutoPopulate{top:var(--vnv-333-ticker-height,33px)!important}
+body[data-arshif-landing-shell] > #vnvHeaderAutoPopulate{top:var(--vnv-header-top,66px)!important}
 </style>
 <script src="https://vervenveda.com/assets/vnv-header-autopopulate.js"></script>
 <script src="https://vervenveda.com/assets/vnv-333-ticker.js"></script>
 <script src="https://vervenveda.com/assets/vnv-ticker-autopopulate.js" data-vnv-ticker-autopopulate></script>
 <script>VNV_TICKER.autoPopulate({before:".ac-crumb",label:"ARSHIF Quick Links",max:12});</script>
-<script>VNV_HEADER.mount({"title":"Khaemenes Academy","subtitle":"ARSHIF · The Living Archive of Human Knowledge","icon":"K","home":"https://vervenveda.com/Khaemenes_Academy.github.io/","actions":[]});</script>
+<script>VNV333Ticker.mount();VNV_HEADER.mount({"title":"Verve N Veda","subtitle":"","icon":"V","home":"https://vervenveda.com/","actions":[]});</script>
 <script src="https://vervenveda.com/assets/khaemenes-campus-phrases.js" defer></script>
 <script src="https://vervenveda.com/assets/khaemenes-interlingual-core.js" defer></script>
 <script src="https://vervenveda.com/Khaemenes_Linguistics.github.io/assets/khaemenes-translator-loader.js?v=1.1.1" defer></script>

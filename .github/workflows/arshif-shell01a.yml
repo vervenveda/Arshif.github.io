@@ -1,0 +1,47 @@
+name: ARSHIF Shell 01A
+on:
+  pull_request:
+    paths:
+      - 'index.html'
+      - 'assets/arshif-core.*'
+      - 'assets/arshif-landing-shell-v1.css'
+      - 'tests/arshif-shell01a.test.mjs'
+      - 'scripts/arshif-shell01a-browser.mjs'
+      - '.github/workflows/arshif-shell01a.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'index.html'
+      - 'assets/arshif-core.*'
+      - 'assets/arshif-landing-shell-v1.css'
+      - 'tests/arshif-shell01a.test.mjs'
+      - 'scripts/arshif-shell01a-browser.mjs'
+      - '.github/workflows/arshif-shell01a.yml'
+permissions:
+  contents: read
+jobs:
+  source-contract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test tests/arshif-shell01a.test.mjs
+      - uses: actions/checkout@v4
+        with:
+          repository: vervenveda/vervenveda.github.io
+          ref: 803a0f5c66e953f6968df5296609c547067b8ab5
+          path: vnv-reference
+          sparse-checkout: |
+            assets/vnv-333-ticker.js
+            assets/vnv-ticker-autopopulate.js
+            assets/vnv-header-autopopulate.js
+            assets/vnv-language.js
+            assets/vnv-external-landing.css
+            assets/vnv-core-toolbar-pilot.css
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+      - run: node scripts/arshif-shell01a-browser.mjs
