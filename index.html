@@ -3827,9 +3827,12 @@ main#main-content .hero-title-accent{display:block;margin:12px auto 0;font-weigh
 #ad-directory [hidden]{display:none!important}
 #ad-complete-registry{max-width:1200px;margin:12px auto}
 @media(max-width:620px){#ad-directory .ad-grid{grid-template-columns:1fr}}
-</style></head>
+</style>
+<link rel="stylesheet" href="https://vervenveda.com/assets/vnv-core-toolbar-pilot.css">
+<style id="vnv-core02-arshif-index">#siteMenu.is-open{z-index:2147483000!important;transition:opacity 180ms ease,visibility 180ms ease}</style>
+</head>
 
-<body data-vnv-outer-landing="true" data-arshif-core>
+<body data-vnv-outer-landing="true" data-arshif-core data-vnv-core-toolbar-pilot="v1">
 <nav class="ac-crumb" aria-label="Breadcrumb"><a href="https://vervenveda.com/">Verve N Veda</a> / Arshif Archives</nav>
 
   <a class="skip-link" href="#main-content">Skip to the archive</a>
@@ -3837,7 +3840,7 @@ main#main-content .hero-title-accent{display:block;margin:12px auto 0;font-weigh
   <div class="page-noise" aria-hidden="true"></div>
 
   <div class="menu-overlay" id="siteMenu" aria-hidden="true">
-    <nav class="menu-panel" aria-label="Archive navigation">
+    <nav class="menu-panel" role="dialog" aria-modal="true" aria-label="Archive index">
       <div class="menu-top">
         <h2 class="menu-title">ARSHIF &amp; Site Index</h2>
         <button class="icon-button" id="closeMenuButton" type="button" aria-label="Close archive menu">
@@ -6587,6 +6590,7 @@ document.addEventListener("click", event => {
       }
     });
 
+    document.addEventListener("vnv:arshif-open-index", openMenu);
     closeMenuButton.addEventListener("click", closeMenu);
 
     siteMenu.addEventListener("click", (event) => {
@@ -6723,7 +6727,7 @@ body > #vnvHeaderAutoPopulate{top:calc(var(--ticker-height,33px) + var(--vnv-aut
 <script src="https://vervenveda.com/assets/khaemenes-campus-phrases.js" defer></script>
 <script src="https://vervenveda.com/assets/khaemenes-interlingual-core.js" defer></script>
 <script src="https://vervenveda.com/Khaemenes_Linguistics.github.io/assets/khaemenes-translator-loader.js?v=1.1.1" defer></script>
-<script src="https://vervenveda.com/assets/vnv-language.js?v=20261202-universal-rc5" defer></script>
+<script src="https://vervenveda.com/assets/vnv-language.js?v=20261203-universal-rc12" defer></script>
 <script id="arshif-class-tools-config">
 window.KhaemenesClassToolsConfigV1=Object.freeze({
  id:"arshif-landing",
@@ -6734,10 +6738,11 @@ window.KhaemenesClassToolsConfigV1=Object.freeze({
   {type:"ecosystem-list",label:"Research",sub:"Research resources",filter:{category:"research",limit:12}},
   {type:"link",label:"Halls",sub:"ARSHIF halls",href:"./halls/"},
   {type:"action",label:"Translate",sub:"Page language",action:"translate"},
-  {type:"link",label:"Profile",sub:"Learner profile",href:"https://vervenveda.com/Khaemenes_Academy.github.io/student/"},
+  {type:"action",label:"Index",sub:"Archive site index",action:"index"},
   {type:"help",label:"Instructions",sub:"How to use tools"}
  ],
  actions:{
+  index({setOpen}){setOpen(false);document.getElementById("vnvClassToolsToggle")?.focus();document.dispatchEvent(new Event("vnv:arshif-open-index"));},
   translate({root}){
    let panel=root.querySelector("[data-vct-translator-panel]");
    if(!panel){
@@ -6794,5 +6799,6 @@ if(new URLSearchParams(location.search).get("page_audit")==="1"){
 })();
 </script>
 <script src="./assets/arshif-departments.js"></script>
+<script src="https://vervenveda.com/assets/vnv-core-toolbar-pilot.js"></script>
 </body>
 </html>

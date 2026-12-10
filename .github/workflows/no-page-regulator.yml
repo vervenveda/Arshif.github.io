@@ -14,4 +14,15 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: node tools/validate-no-page-regulator.mjs\n      - run: node tools/validate-arshif-landing-shell.mjs
+      - run: node tools/validate-no-page-regulator.mjs
+      - run: node tools/validate-arshif-landing-shell.mjs
+      - run: node --test tests/arshif-tr06-reconciliation.test.mjs
+      - uses: actions/checkout@v4
+        with:
+          repository: vervenveda/vervenveda.github.io
+          ref: 803a0f5c66e953f6968df5296609c547067b8ab5
+          path: vnv-reference
+          sparse-checkout: assets/vnv-language.js
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+      - run: node scripts/arshif-tr06-browser-acceptance.mjs

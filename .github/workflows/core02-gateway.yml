@@ -1,0 +1,26 @@
+name: CORE02 Gateway Pilot
+on:
+  pull_request:
+    paths:
+      - 'index.html'
+      - 'tests/core02-gateway.test.mjs'
+      - '.github/workflows/core02-gateway.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'index.html'
+      - 'tests/core02-gateway.test.mjs'
+      - '.github/workflows/core02-gateway.yml'
+permissions:
+  contents: read
+jobs:
+  source-contract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test tests/core02-gateway.test.mjs
