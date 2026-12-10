@@ -25,8 +25,10 @@ const dialog=html.match(/<dialog class="ac-dialog" id="acFeatureDialog"[\s\S]*?<
 const tickerStyle=html.match(/<style id="arshif-canonical-dual-ticker-stack">[\s\S]*?<\/style>/)[0];
 const auto=html.match(/<script>VNV_TICKER\.autoPopulate[\s\S]*?<\/script>/)[0];
 const mount=html.match(/<script>VNV333Ticker\.mount[\s\S]*?<\/script>/)[0];
+const fullMain=html.slice(html.indexOf('<main id="main-content">'),html.indexOf('</main>')+7);
+const footer=html.match(/<footer class="site-footer">[\s\S]*?<\/footer>/)[0];
 const widths=[1280,768,390];
-const fixture='<!doctype html><html lang="en"><head>'+head+'</head>'+body+crumb+'<main id="main-content">'+hero+about+dialog+'</main>'+tickerStyle+
+const fixture='<!doctype html><html lang="en"><head>'+head+'</head>'+body+crumb+fullMain+footer+tickerStyle+
 '<script>window.VNV_TRANSLATION_OFFLINE_ONLY=true;window.fetch=()=>Promise.reject(Error("fixture network blocked"));<\/script>'+
 '<script src="/vnv/vnv-header-autopopulate.js"><\/script><script src="/vnv/vnv-333-ticker.js"><\/script><script src="/vnv/vnv-ticker-autopopulate.js"><\/script>'+auto+mount+
 '<script src="/vnv/vnv-language.js" defer><\/script><script src="/assets/arshif-core.js"><\/script>'+
@@ -45,10 +47,27 @@ window.addEventListener('load',async()=>{
   checks.breadcrumb=eq(cr.top,hr.bottom);
   const links=[...document.querySelectorAll('.arshif-access-actions > a')];
   const colors=links.map(e=>{const s=getComputedStyle(e);return {text:s.webkitTextFillColor,bg:s.backgroundColor,opacity:s.opacity,w:rect(e).width,h:rect(e).height}});
-  checks.access=links.length===3&&colors.every(c=>c.text==='rgb(36, 48, 56)'&&c.bg==='rgb(255, 248, 233)'&&c.opacity==='1'&&eq(c.w,colors[0].w)&&eq(c.h,colors[0].h));
+  checks.access=links.length===3&&colors.every(c=>c.text==='rgb(36, 48, 56)'&&c.bg==='rgb(255, 254, 250)'&&c.opacity==='1'&&eq(c.w,colors[0].w)&&eq(c.h,colors[0].h));
   const about=getComputedStyle(document.querySelector('.arshif-about .section-copy'));
   checks.reading=about.fontSize==='18px'&&about.textAlign==='left'&&about.color==='rgb(36, 48, 56)';
-  checks.palette=getComputedStyle(document.body).backgroundColor==='rgb(244, 240, 231)'&&getComputedStyle(document.querySelector('.arshif-canonical-hero')).backgroundColor==='rgb(36, 48, 56)'&&getComputedStyle(document.querySelector('.arshif-about')).backgroundColor==='rgb(255, 248, 233)';
+  checks.palette=getComputedStyle(document.body).backgroundColor==='rgb(244, 240, 231)'&&getComputedStyle(document.querySelector('.arshif-canonical-hero')).backgroundColor==='rgb(36, 48, 56)'&&getComputedStyle(document.querySelector('.arshif-about')).backgroundColor==='rgb(255, 254, 250)';
+
+  const registry=id('ad-complete-registry');registry.open=true;
+  const halls=id('arshifHallsDisclosure');halls.open=true;
+  const cardMarkup='<h3>Fixture resource</h3><p class="hall-description">Representative archive description for reading comfort.</p><div class="card-actions"><a class="enter-link" href="#fixture">Open</a><button class="details-button">Research Scope</button></div>';
+  const grid=id('hallGrid');
+  for(let i=0;i<3;i++){const card=document.createElement('article');card.className='hall-card';card.innerHTML=cardMarkup;grid.append(card)}
+  const cards=[...grid.children],cardStyle=getComputedStyle(cards[0]),desc=getComputedStyle(cards[0].querySelector('.hall-description'));
+  checks.bodyCards=cardStyle.backgroundColor==='rgb(255, 254, 250)'&&desc.color==='rgb(36, 48, 56)'&&desc.fontSize==='18px'&&desc.textAlign==='left';
+  const actions=[...cards[0].querySelectorAll('.card-actions > *')].map(rect);
+  checks.actionSymmetry=eq(actions[0].width,actions[1].width)&&eq(actions[0].height,actions[1].height);
+  const gr=rect(grid),last=rect(cards[2]);checks.oddCentered=eq(last.left+last.width/2,gr.left+gr.width/2);
+  cards[1].hidden=true;checks.filteredHidden=getComputedStyle(cards[1]).display==='none';
+  cards[1].hidden=false;
+  const summary=getComputedStyle(halls.querySelector('summary'));
+  checks.accordionContrast=summary.backgroundColor==='rgb(36, 48, 56)'&&summary.color==='rgb(255, 254, 250)';
+  const foot=getComputedStyle(document.querySelector('.site-footer'));checks.footer=foot.backgroundColor==='rgb(36, 48, 56)'&&getComputedStyle(document.querySelector('.footer-copy')).color==='rgb(255, 254, 250)';
+  registry.open=false;
   checks.noOverflow=document.documentElement.scrollWidth<=innerWidth+2;
   h.querySelector('.vnv-header-menu-button').click();
   const overlay=id('vnvEnrichedMenuOverlay');
@@ -56,7 +75,7 @@ window.addEventListener('load',async()=>{
   overlay.querySelector('.vnv-menu-close').click();
   checks.close=overlay.dataset.open==='false';
   document.querySelector('[data-ac-feature]').click();checks.feature=id('acFeatureDialog').open;id('acFeatureDialog').querySelector('[data-ac-close]').click();
-  metrics={tickerGap:ar.top-tr.bottom,headerGap:hr.top-ar.bottom,translator:{top:lr.top,bottom:lr.bottom},header:{top:hr.top,bottom:hr.bottom},colors,bodyWidth:document.documentElement.scrollWidth};
+  metrics={cardReading:{bg:cardStyle.backgroundColor,color:desc.color,fontSize:desc.fontSize,textAlign:desc.textAlign},tickerGap:ar.top-tr.bottom,headerGap:hr.top-ar.bottom,translator:{top:lr.top,bottom:lr.bottom},header:{top:hr.top,bottom:hr.bottom},colors,bodyWidth:document.documentElement.scrollWidth};
  }catch(e){checks.exception=false;metrics.error=String(e)}
  const xhr=new XMLHttpRequest();xhr.open('POST','/receipt');xhr.setRequestHeader('Content-Type','application/json');xhr.send(JSON.stringify({width:innerWidth,checks,metrics,pass:Object.values(checks).every(Boolean)}));
 });

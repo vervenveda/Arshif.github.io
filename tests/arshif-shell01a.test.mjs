@@ -17,9 +17,17 @@ test('landing no longer competes with canonical embedded translator',()=>{
  assert.ok(!css.includes('grid-template-columns:minmax(0,1fr) 44px'));
 });
 test('palette, readable controls, and existing translation markers',()=>{
- for(const color of ['#f4f0e7','#fff8e9','#243038'])assert.ok(css.includes(color));
+ for(const color of ['#f4f0e7','#fffefa','#243038'])assert.ok(css.includes(color));
  assert.match(css,/-webkit-text-fill-color:var\(--arshif-shell-charcoal\)!important/);
  assert.match(css,/font:400 18px\/1\.7/);
  assert.equal((html.match(/data-i18n-public data-i18n-domain="research"/g)||[]).length,38);
  assert.match(html,/<form id="ad-search-form" data-i18n-ignore data-i18n-no-online>/);
+});
+
+test('approved cream and catalogue presentation preserve live and withheld resources',()=>{
+ assert.match(css,/--arshif-shell-cream:#fffefa;/);
+ assert.match(css,/nth-last-child\(1 of :not\(\[hidden\]\)\)/);
+ assert.match(css,/\[hidden\]\{display:none!important\}/);
+ for(const id of ['hallGrid','matrixGrid','researchGrid','networkGrid','futureGrid','ad-directory','ad-complete-registry'])assert.ok(html.includes('id="'+id+'"'));
+ assert.match(css, /font:400 18px\/1\.7/);
 });

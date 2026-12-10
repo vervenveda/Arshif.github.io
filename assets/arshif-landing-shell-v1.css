@@ -2,7 +2,7 @@
    Approved palette direction: light khaki parchment, light cream, charcoal. */
 body[data-arshif-landing-shell="v1"]{
  --arshif-shell-parchment:#f4f0e7;
- --arshif-shell-cream:#fff8e9;
+ --arshif-shell-cream:#fffefa;
  --arshif-shell-charcoal:#243038;
  --studio-ivory:var(--arshif-shell-parchment);
  --studio-paper:var(--arshif-shell-cream);
@@ -64,4 +64,109 @@ body[data-arshif-landing-shell="v1"] main#main-content .arshif-feature-card{
 @media(max-width:620px){
  body[data-arshif-landing-shell="v1"] main#main-content .arshif-canonical-hero{padding:24px 16px!important}
  body[data-arshif-landing-shell="v1"] main#main-content .arshif-canonical-hero .arshif-access-actions{grid-template-columns:1fr!important;max-width:300px}
+}
+
+/* AR-SHELL01B — approved cream #FFFEFA, unified reading surfaces.
+   Leave registry ownership, accordion state, filtering and shared chrome unchanged. */
+body[data-arshif-landing-shell="v1"] main#main-content :is(.hall-card,.future-card,.census-card,.principle,.manifesto,.arshif-mentor-card,#ad-directory article){
+ background:var(--arshif-shell-cream)!important;color:var(--arshif-shell-charcoal)!important;
+ border-color:#c9c3b4!important;border-radius:7px!important;box-shadow:none!important;
+}
+body[data-arshif-landing-shell="v1"] main#main-content :is(#ad-directory,#ad-complete-registry,.arshif-catalogue-disclosure,.arshif-future-disclosure,.archive-toolbar,#ad-directory details){
+ background:var(--arshif-shell-parchment)!important;color:var(--arshif-shell-charcoal)!important;
+ border-color:#c9c3b4!important;border-radius:7px!important;
+}
+body[data-arshif-landing-shell="v1"] main#main-content :is(.section-heading h2,.hall-card h3,.future-card h3,.census-card strong,.principle h3,.arshif-mentor-card h2,#ad-heading,#ad-directory article h3){
+ color:var(--arshif-shell-charcoal)!important;text-align:center!important;font-weight:400!important;
+}
+body[data-arshif-landing-shell="v1"] main#main-content :is(.section-copy,.hall-description,.hall-status-note,.future-card p,.principle p,#ad-directory article p,.resource-note,.arshif-mentor-card .section-copy){
+ color:var(--arshif-shell-charcoal)!important;-webkit-text-fill-color:var(--arshif-shell-charcoal)!important;opacity:1!important;
+ font:400 18px/1.7 "Brandon Grotesque",Nunito,Arial,sans-serif!important;text-align:left!important;max-width:70ch!important;
+ overflow-wrap:anywhere;
+}
+body[data-arshif-landing-shell="v1"] main#main-content :is(.hall-category,.resource-provider,.results-line,.census-card span,#ad-status){
+ color:var(--arshif-shell-charcoal)!important;opacity:1!important;font-size:16px!important;font-weight:400!important;
+}
+body[data-arshif-landing-shell="v1"] main#main-content :is(.arshif-catalogue-summary,.arshif-future-summary,#ad-directory summary,#ad-complete-registry>summary){
+ background:var(--arshif-shell-charcoal)!important;color:var(--arshif-shell-cream)!important;
+ -webkit-text-fill-color:var(--arshif-shell-cream)!important;border-radius:7px!important;
+ font-weight:400!important;min-height:58px;box-sizing:border-box;
+}
+body[data-arshif-landing-shell="v1"] main#main-content :is(.arshif-catalogue-summary,.arshif-future-summary) *{
+ color:var(--arshif-shell-cream)!important;-webkit-text-fill-color:var(--arshif-shell-cream)!important;opacity:1!important;
+}
+body[data-arshif-landing-shell="v1"] main#main-content :is(.archive-search,#ad-query){
+ background:var(--arshif-shell-cream)!important;color:var(--arshif-shell-charcoal)!important;
+ border-color:var(--arshif-shell-charcoal)!important;border-radius:7px!important;min-height:44px;
+}
+body[data-arshif-landing-shell="v1"] main#main-content :is(.archive-search,#ad-query)::placeholder{
+ color:#555b60!important;opacity:1!important;
+}
+body[data-arshif-landing-shell="v1"] main#main-content :is(.hall-card,.ad-grid article) :is(.card-actions,.ad-actions){
+ display:flex!important;flex-wrap:wrap!important;gap:9px!important;align-items:stretch!important;justify-content:center!important;
+ width:100%;margin-top:auto;
+}
+body[data-arshif-landing-shell="v1"] main#main-content :is(.card-actions,.ad-actions) > :is(a,button,.disabled-link),
+body[data-arshif-landing-shell="v1"] main#main-content :is(.arshif-mentor-action,#ad-search-form button,#ad-search-form .ad-button){
+ box-sizing:border-box!important;min-height:48px!important;border-radius:7px!important;
+ display:inline-flex!important;align-items:center!important;justify-content:center!important;
+ font:400 16px/1.4 Nunito,Arial,sans-serif!important;text-align:center!important;
+ white-space:normal!important;overflow-wrap:anywhere;
+ background:var(--arshif-shell-charcoal)!important;color:var(--arshif-shell-cream)!important;
+ -webkit-text-fill-color:var(--arshif-shell-cream)!important;border:1px solid var(--arshif-shell-charcoal)!important;
+}
+body[data-arshif-landing-shell="v1"] main#main-content :is(.card-actions,.ad-actions) > :is(a,button,.disabled-link){
+ flex:1 1 0!important;width:auto!important;min-width:0!important;
+}
+body[data-arshif-landing-shell="v1"] main#main-content .card-actions > .disabled-link{
+ background:var(--arshif-shell-parchment)!important;color:var(--arshif-shell-charcoal)!important;
+ -webkit-text-fill-color:var(--arshif-shell-charcoal)!important;border-style:dashed!important;
+}
+body[data-arshif-landing-shell="v1"] main#main-content :is(.card-actions,.ad-actions) > :is(a,button):hover,
+body[data-arshif-landing-shell="v1"] main#main-content .arshif-mentor-action:hover{
+ background:var(--arshif-shell-cream)!important;color:var(--arshif-shell-charcoal)!important;
+ -webkit-text-fill-color:var(--arshif-shell-charcoal)!important;
+}
+body[data-arshif-landing-shell="v1"] main#main-content #ad-search-form > :is(button,a){flex:1 1 120px!important}
+body[data-arshif-landing-shell="v1"] main#main-content :is(#hallGrid,#matrixGrid,#researchGrid,#networkGrid,#futureGrid,.ad-grid){
+ grid-template-columns:repeat(4,minmax(0,1fr))!important;grid-auto-rows:1fr;align-items:stretch!important;gap:14px!important;
+}
+body[data-arshif-landing-shell="v1"] main#main-content :is(#hallGrid,#matrixGrid,#researchGrid,#networkGrid,#futureGrid,.ad-grid) > :is(.hall-card,.future-card,article){
+ grid-column:span 2!important;min-width:0!important;box-sizing:border-box;min-height:0!important;height:100%!important;
+}
+body[data-arshif-landing-shell="v1"] main#main-content :is(#hallGrid,#matrixGrid,#researchGrid,#networkGrid,#futureGrid,.ad-grid) > :is(.hall-card,.future-card,article):nth-last-child(1 of :not([hidden])):nth-child(odd of :not([hidden])){
+ grid-column:2 / span 2!important;
+}
+body[data-arshif-landing-shell="v1"] main#main-content :is(.hall-card,.future-card,.ad-grid article)[hidden]{display:none!important}
+body[data-arshif-landing-shell="v1"] #acFeatureDialog{
+ background:var(--arshif-shell-cream)!important;color:var(--arshif-shell-charcoal)!important;
+}
+body[data-arshif-landing-shell="v1"] #acFeatureDialog :is(a,button){
+ background:var(--arshif-shell-charcoal)!important;color:var(--arshif-shell-cream)!important;
+ -webkit-text-fill-color:var(--arshif-shell-cream)!important;
+}
+body[data-arshif-landing-shell="v1"] > .site-footer{
+ background:var(--arshif-shell-charcoal)!important;color:var(--arshif-shell-cream)!important;
+ text-align:center!important;
+}
+body[data-arshif-landing-shell="v1"] > .site-footer :is(p,a,span){
+ color:var(--arshif-shell-cream)!important;-webkit-text-fill-color:var(--arshif-shell-cream)!important;opacity:1!important;
+ font-size:14px!important;font-weight:400!important;
+}
+body[data-arshif-landing-shell="v1"] > .site-footer .footer-links a{background:transparent!important;border-color:var(--arshif-shell-cream)!important}
+@media(max-width:620px){
+ body[data-arshif-landing-shell="v1"] main#main-content :is(#hallGrid,#matrixGrid,#researchGrid,#networkGrid,#futureGrid,.ad-grid){grid-template-columns:minmax(0,1fr)!important;grid-auto-rows:auto}
+ body[data-arshif-landing-shell="v1"] main#main-content :is(#hallGrid,#matrixGrid,#researchGrid,#networkGrid,#futureGrid,.ad-grid) > :is(.hall-card,.future-card,article),
+ body[data-arshif-landing-shell="v1"] main#main-content :is(#hallGrid,#matrixGrid,#researchGrid,#networkGrid,#futureGrid,.ad-grid) > :is(.hall-card,.future-card,article):nth-last-child(1 of :not([hidden])):nth-child(odd of :not([hidden])){grid-column:auto!important}
+}
+
+/* Match the existing catalogue-specific selectors, not just generic card classes. */
+body[data-arshif-landing-shell="v1"] main#main-content :is(#hallGrid,#matrixGrid,#researchGrid,#networkGrid) > .hall-card,
+body[data-arshif-landing-shell="v1"] main#main-content #futureGrid > .future-card{
+ background:var(--arshif-shell-cream)!important;color:var(--arshif-shell-charcoal)!important;
+}
+body[data-arshif-landing-shell="v1"] main#main-content :is(#hallGrid,#matrixGrid,#researchGrid,#networkGrid) > .hall-card :is(.hall-description,.hall-status-note),
+body[data-arshif-landing-shell="v1"] main#main-content #futureGrid > .future-card p{
+ color:var(--arshif-shell-charcoal)!important;-webkit-text-fill-color:var(--arshif-shell-charcoal)!important;
+ font:400 18px/1.7 "Brandon Grotesque",Nunito,Arial,sans-serif!important;text-align:left!important;opacity:1!important;
 }
